@@ -1,0 +1,274 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML33</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chilla-cookie-shop">
+<style>
+#chilla-cookie-shop{
+ --cookie-yellow:#fff4c9;
+ width:100%;
+ max-width:340px;
+ margin:auto;
+ padding:15px 12px;
+ box-sizing:border-box;
+ background:url('https://basepic.com/W9B8mUcW.jpg') center center / cover no-repeat;
+ border:1px solid #efc5d4;
+ border-radius:0;
+ text-align:center;
+}
+#chilla-cookie-shop *{box-sizing:border-box}
+#chilla-cookie-shop .cc-title{
+ margin:0;
+ color:#a75d79;
+ font-family:'Love Ya Like A Sister',cursive;
+ font-size:21px;
+ font-weight:normal;
+}
+#chilla-cookie-shop .cc-subtitle{
+ margin:3px 0 12px;
+ color:#a77b87;
+ font-family:'Princess Sofia',cursive;
+ font-size:14px;
+}
+#chilla-cookie-shop .cc-flavors{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:5px;
+ margin-bottom:8px;
+}
+#chilla-cookie-shop .cc-flavor{
+ border:1px solid #e9c1d0;
+ border-radius:0;
+ padding:5px 8px;
+ background:var(--cookie-yellow);
+ color:#956477;
+ font-size:8px;
+ cursor:pointer;
+}
+#chilla-cookie-shop .cc-flavor.active{
+ background:#f3dce5;
+ border-color:#dcaabd;
+}
+#chilla-cookie-shop .cc-stage{
+ position:relative;
+ height:200px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+#chilla-cookie-shop .cc-cookie-picture{
+ position:relative;
+ width:180px;
+ height:180px;
+ flex:none;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ cursor:pointer;
+ -webkit-tap-highlight-color:transparent;
+ touch-action:manipulation;
+ background:var(--cookie-yellow);
+ border:1px solid #efdfaa;
+ border-radius:0;
+}
+#chilla-cookie-shop .cc-cookie-picture img{
+ position:relative;
+ z-index:1;
+ width:170px;
+ height:170px;
+ object-fit:contain;
+ display:block;
+ pointer-events:none;
+ user-select:none;
+}
+#chilla-cookie-shop .cc-bites{
+ position:absolute;
+ z-index:2;
+ inset:0;
+ width:180px;
+ height:180px;
+ pointer-events:none;
+ overflow:visible;
+}
+#chilla-cookie-shop .cc-bite{
+ fill:var(--cookie-yellow);
+ opacity:0;
+ transition:opacity .12s ease;
+ pointer-events:none;
+}
+#chilla-cookie-shop .cc-bite.show{opacity:1}
+#chilla-cookie-shop .cc-again{
+ position:absolute;
+ left:50%;
+ top:50%;
+ transform:translate(-50%,-50%);
+ display:none;
+ border:1px solid #e5bdcc;
+ border-radius:0;
+ padding:7px 13px;
+ background:var(--cookie-yellow);
+ color:#986477;
+ font-size:8px;
+ white-space:nowrap;
+ cursor:pointer;
+}
+#chilla-cookie-shop .cc-again.show{display:block}
+</style>
+
+<h2 class="cc-title">Cookie Corner</h2>
+<div class="cc-subtitle">pick your sweetest treat</div>
+
+<div class="cc-flavors">
+ <button type="button" class="cc-flavor active" data-flavor="0">Classic</button>
+ <button type="button" class="cc-flavor" data-flavor="1">Cookies &amp; Cream</button>
+ <button type="button" class="cc-flavor" data-flavor="2">Cheesecake</button>
+ <button type="button" class="cc-flavor" data-flavor="3">Double Choco</button>
+ <button type="button" class="cc-flavor" data-flavor="4">Red Velvet</button>
+</div>
+
+<div class="cc-stage">
+ <div class="cc-cookie-picture">
+  <img class="cc-cookie-img" src="https://basepic.com/4iV4AL9H.png" alt="Cookie" draggable="false">
+
+  <svg class="cc-bites" viewBox="0 0 190 190" aria-hidden="true">
+
+   <!-- 1 -->
+   <path class="cc-bite" d="
+    M190 0 H200 V190 H190 V158
+    C180 159 174 147 163 151
+    C151 156 143 143 134 136
+    C124 127 129 113 119 105
+    C109 97 116 81 126 70
+    C137 59 133 43 148 35
+    C163 27 176 35 185 18 L190 0 Z"></path>
+
+   <!-- 2 -->
+   <path class="cc-bite" d="
+    M190 0 H200 V190 H190 V150
+    C174 156 163 140 149 148
+    C132 158 118 139 105 126
+    C91 112 99 94 82 80
+    C68 68 81 44 96 31
+    C108 20 121 8 132 0 Z"></path>
+
+   <!-- 3 -->
+   <path class="cc-bite" d="
+    M190 0 H200 V190 H190 V133
+    C166 145 147 123 128 137
+    C105 154 86 129 69 111
+    C50 91 61 66 39 48
+    C22 34 34 13 51 0 Z"></path>
+
+   <!-- 4 -->
+   <path class="cc-bite" d="
+    M43 0
+    C69 13 25 27 46 45
+    C72 65 21 77 44 96
+    C72 118 20 130 45 149
+    C69 168 27 178 43 187
+    L190 190 H200 V0 Z"></path>
+
+   <!-- 5 -->
+   <path class="cc-bite" d="
+    M7 0
+    C28 13 0 27 10 43
+    C25 60 0 73 9 90
+    C24 108 0 122 10 139
+    C24 157 0 171 8 184
+    L190 190 H200 V0 Z"></path>
+
+   <!-- 6 -->
+   <path class="cc-bite" d="M0 0 H190 V190 H0 Z"></path>
+  </svg>
+ </div>
+
+ <button class="cc-again" type="button">GET ANOTHER ONE</button>
+</div>
+
+<script>
+(function(){
+ const root=document.getElementById('chilla-cookie-shop');
+ if(!root||root.dataset.ready==='yes')return;
+ root.dataset.ready='yes';
+
+ const photos=[
+  'https://basepic.com/4iV4AL9H.png',
+  'https://basepic.com/8XaRtKLs.png',
+  'https://basepic.com/ugfd9H6s.png',
+  'https://basepic.com/zqwNaxrS.png',
+  'https://basepic.com/ND868CCv.png'
+ ];
+
+ const img=root.querySelector('.cc-cookie-img');
+ const cookie=root.querySelector('.cc-cookie-picture');
+ const paths=[...root.querySelectorAll('.cc-bite')];
+ const again=root.querySelector('.cc-again');
+ const buttons=[...root.querySelectorAll('.cc-flavor')];
+
+ let count=0;
+ let currentFlavor=0;
+
+ const imageCache=photos.map(src=>{
+  const picture=new Image();
+  picture.decoding='async';
+  picture.src=src;
+  return picture;
+ });
+
+ function reset(){
+  count=0;
+  paths.forEach(p=>p.classList.remove('show'));
+  cookie.style.display='flex';
+  again.classList.remove('show');
+ }
+
+ function takeBite(){
+  if(count>=6)return;
+  paths[count].classList.add('show');
+  count++;
+  if(count===6){
+   cookie.style.display='none';
+   again.classList.add('show');
+  }
+ }
+
+ cookie.addEventListener('click',takeBite);
+
+ buttons.forEach(button=>{
+  button.addEventListener('click',()=>{
+   const index=Number(button.dataset.flavor);
+   currentFlavor=index;
+   buttons.forEach(b=>b.classList.toggle('active',b===button));
+   reset();
+
+   const cached=imageCache[index];
+
+   if(cached.complete&&cached.naturalWidth>0){
+    img.src=cached.src;
+   }else{
+    cached.onload=()=>{
+     if(currentFlavor===index)img.src=cached.src;
+    };
+   }
+  });
+ });
+
+ again.addEventListener('click',reset);
+})();
+</script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

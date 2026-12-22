@@ -1,0 +1,1063 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML42</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chielo-arcade">
+
+<link href="https://fonts.googleapis.com/css2?family=Henny+Penny&amp;display=swap" rel="stylesheet">
+
+<style>
+#chielo-arcade {
+  width:100%;
+  max-width:300px;
+  margin:12px auto;
+  font-family:Arial,sans-serif;
+}
+#chielo-arcade * {box-sizing:border-box;}
+
+/* ARCADE MACHINE */
+#chielo-arcade .arcade-machine {
+  position:relative;
+  width:100%;
+  max-width:260px;
+  aspect-ratio:156 / 240;
+  margin:auto;
+  cursor:pointer;
+  transition:transform .25s;
+  filter:drop-shadow(0 5px 6px #554a8a55);
+}
+#chielo-arcade .arcade-machine:hover {
+  transform:translateY(-4px);
+}
+#chielo-arcade .arcade-machine:active {
+  transform:scale(.98);
+  filter:drop-shadow(0 0 9px white);
+}
+#chielo-arcade .arcade-machine > img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:fill;
+  display:block;
+  z-index:1;
+}
+
+/* ARCADE SCREEN */
+#chielo-arcade .machine-screen {
+  position:absolute;
+  z-index:2;
+  left:19.2%;
+  top:12.5%;
+  width:61%;
+  height:65%;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  background:
+    radial-gradient(circle at 50% 45%,#263c82 0%,#111333 65%,#070817 100%);
+  border-radius:2px;
+}
+#chielo-arcade .screen-stars {
+  position:absolute;
+  inset:0;
+  opacity:.8;
+  background-image:
+    radial-gradient(white 1px,transparent 1.5px),
+    radial-gradient(#8eeaff 1px,transparent 1.5px),
+    radial-gradient(#e5aaff 1px,transparent 1.5px);
+  background-size:23px 25px,31px 37px,41px 33px;
+  background-position:0 0,10px 12px,20px 5px;
+  animation:screenStars 5s linear infinite;
+}
+@keyframes screenStars {
+  from {background-position:0 0,10px 12px,20px 5px;}
+  to {background-position:23px 25px,41px 49px,61px 38px;}
+}
+
+/* FLOATING GAME ICONS */
+#chielo-arcade .screen-game-icons {
+  position:relative;
+  z-index:1;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  margin-bottom:13px;
+}
+#chielo-arcade .screen-game-icons span {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:9px;
+  font-size:21px;
+  background:linear-gradient(145deg,#7955c8,#344b9c);
+  border:1px solid #ffffffaa;
+  box-shadow:0 0 10px #9bdfff99;
+  animation:iconFloat 1.8s ease-in-out infinite alternate;
+}
+#chielo-arcade .screen-game-icons span:nth-child(2) {
+  animation-delay:.3s;
+  background:linear-gradient(145deg,#d66ab8,#6544a6);
+}
+#chielo-arcade .screen-game-icons span:nth-child(3) {
+  animation-delay:.6s;
+  background:linear-gradient(145deg,#42bfc8,#3e62a8);
+}
+@keyframes iconFloat {
+  from {transform:translateY(3px) rotate(-5deg);}
+  to {transform:translateY(-5px) rotate(5deg);}
+}
+
+/* START - DIAM SAAT NORMAL */
+#chielo-arcade .screen-start {
+  position:relative;
+  z-index:1;
+  display:inline-block;
+  border:1px solid white;
+  border-radius:8px;
+  padding:7px 22px;
+  color:white;
+  font-family:'Henny Penny',cursive;
+  font-size:20px;
+  letter-spacing:2px;
+  background:linear-gradient(135deg,#a45ce0,#456ec5);
+  box-shadow:0 0 8px white,0 0 17px #8adfff;
+  transform:translateY(0) scale(1);
+  animation:none;
+}
+
+/* START BERGERAK HANYA SAAT HOVER */
+#chielo-arcade .arcade-machine:hover .screen-start {
+  animation:startHover 1.2s ease-in-out infinite alternate;
+}
+@keyframes startHover {
+  0% {
+    transform:translateY(3px) scale(1);
+    box-shadow:0 0 5px white,0 0 10px #8adfff;
+  }
+  100% {
+    transform:translateY(-5px) scale(1.08);
+    box-shadow:0 0 12px white,0 0 22px #8adfff;
+  }
+}
+#chielo-arcade .screen-caption {
+  position:relative;
+  z-index:1;
+  margin-top:9px;
+  color:#d9eaff;
+  font-size:8px;
+  letter-spacing:1px;
+  text-shadow:0 0 5px #8eeaff;
+}
+
+/* POPUP */
+#chielo-arcade .arcade-overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:999999;
+  background:rgba(14,10,40,.82);
+  backdrop-filter:blur(8px);
+  justify-content:center;
+  align-items:center;
+  padding:12px;
+}
+#chielo-arcade .arcade-overlay.open {
+  display:flex;
+}
+
+/* GALAXY WINDOW */
+#chielo-arcade .arcade-window {
+  width:100%;
+  max-width:420px;
+  max-height:90vh;
+  overflow-y:auto;
+  position:relative;
+  padding:23px 17px;
+  border:2px solid #d8c5ff;
+  border-radius:22px;
+  text-align:center;
+  color:white;
+  background:
+    radial-gradient(ellipse at 10% 10%,#6446a7 0%,transparent 42%),
+    radial-gradient(ellipse at 90% 80%,#245f9b 0%,transparent 43%),
+    radial-gradient(ellipse at 50% 50%,#291c65 0%,#100d35 100%);
+  box-shadow:
+    0 0 12px #bda3ff,
+    0 0 30px #7158d9,
+    0 12px 35px #0009,
+    inset 0 0 25px #9e7dff35;
+  animation:galaxyPop .35s ease;
+}
+@keyframes galaxyPop {
+  from {opacity:0;transform:scale(.85) translateY(15px);}
+  to {opacity:1;transform:scale(1) translateY(0);}
+}
+#chielo-arcade .arcade-window:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  border-radius:20px;
+  background-image:
+    radial-gradient(white 1px,transparent 1.5px),
+    radial-gradient(#c7b5ff 1px,transparent 1.5px),
+    radial-gradient(#80e9ff 1px,transparent 1.5px);
+  background-size:37px 43px,59px 61px,83px 73px;
+  background-position:0 0,20px 15px,40px 30px;
+  opacity:.35;
+}
+#chielo-arcade .arcade-window > *:not(.arcade-close) {
+  position:relative;
+}
+#chielo-arcade .arcade-close {
+  position:absolute;
+  top:10px;
+  right:11px;
+  z-index:3;
+  width:29px;
+  height:29px;
+  border:1px solid white;
+  border-radius:50%;
+  color:white;
+  background:linear-gradient(135deg,#d78bff,#8060d9);
+  font-size:19px;
+  cursor:pointer;
+}
+
+/* TITLES */
+#chielo-arcade .arcade-title {
+  font-family:'Henny Penny',cursive;
+  font-size:30px;
+  color:#f4d8ff;
+  text-shadow:0 0 5px white,0 0 12px #dc8cff,2px 3px 0 #6243a8;
+  margin:3px 0;
+}
+#chielo-arcade .arcade-subtitle {
+  color:#b8e8ff;
+  font-size:9px;
+  letter-spacing:2px;
+  margin:8px 0 20px;
+}
+
+/* GAME MENU */
+#chielo-arcade .game-menu {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  max-width:310px;
+  margin:0 auto;
+}
+#chielo-arcade .game-choice {
+  min-width:0;
+  aspect-ratio:1;
+  border:1px solid #ffffffb5;
+  border-radius:15px;
+  color:white;
+  cursor:pointer;
+  padding:10px 5px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:linear-gradient(145deg,#7954c9,#42317e 60%,#30265e);
+  box-shadow:
+    0 5px 0 #21194b,
+    0 0 12px #9e79ff75,
+    inset 0 2px 5px #ffffff55;
+  transition:.22s;
+}
+#chielo-arcade .game-choice:nth-child(2) {
+  background:linear-gradient(145deg,#5c9de2,#4251a5 60%,#312e70);
+}
+#chielo-arcade .game-choice:nth-child(3) {
+  background:linear-gradient(145deg,#e58acb,#9d54b9 60%,#633c91);
+}
+#chielo-arcade .game-choice:nth-child(4) {
+  background:linear-gradient(145deg,#43c7c1,#3474b8 60%,#293b82);
+}
+#chielo-arcade .game-choice:hover {
+  transform:translateY(-4px);
+  filter:brightness(1.2);
+}
+#chielo-arcade .game-choice:active {
+  transform:translateY(3px);
+  filter:brightness(1.2) drop-shadow(0 0 7px white);
+}
+#chielo-arcade .game-icon {
+  font-size:35px;
+  line-height:1;
+}
+#chielo-arcade .game-choice strong {
+  font-size:11px;
+  letter-spacing:1px;
+}
+#chielo-arcade .game-choice small {
+  font-size:9px;
+  color:#e1d9ff;
+}
+
+/* GAME SCREENS */
+#chielo-arcade .game-screen {display:none;}
+#chielo-arcade .game-screen.active {display:block;}
+#chielo-arcade .game-name {
+  font-family:'Henny Penny',cursive;
+  color:#f2d7ff;
+  font-size:24px;
+  margin:4px 0 12px;
+  text-shadow:0 0 9px #c18aff;
+}
+#chielo-arcade .game-message {
+  min-height:24px;
+  color:#c9eaff;
+  font-size:12px;
+  margin:10px 0;
+}
+#chielo-arcade .game-info {
+  display:flex;
+  gap:9px;
+  justify-content:center;
+  margin:12px 0;
+}
+#chielo-arcade .info-box {
+  flex:1;
+  padding:9px;
+  border:1px solid #bca8ff;
+  border-radius:10px;
+  background:#ffffff12;
+  color:#c9c4ff;
+  font-size:10px;
+}
+#chielo-arcade .info-box strong {
+  display:block;
+  color:white;
+  font-size:18px;
+  margin-top:4px;
+}
+#chielo-arcade .arcade-action {
+  padding:11px 16px;
+  margin:9px 3px 0;
+  border:1px solid white;
+  border-radius:10px;
+  background:linear-gradient(135deg,#c58aff,#7862dc,#526fc6);
+  color:white;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1px;
+  cursor:pointer;
+  box-shadow:0 4px 0 #33245f,0 0 10px #b58cff66;
+}
+#chielo-arcade .arcade-action:active {
+  filter:brightness(1.2) drop-shadow(0 0 7px white);
+}
+#chielo-arcade .arcade-back {
+  background:linear-gradient(135deg,#65c9db,#5275c7);
+  box-shadow:0 4px 0 #294c86;
+}
+
+/* TIC TAC TOE */
+#chielo-arcade .ttt-board {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  max-width:245px;
+  margin:15px auto;
+}
+#chielo-arcade .ttt-cell {
+  aspect-ratio:1;
+  border:1px solid #c5b7ff;
+  border-radius:12px;
+  background:linear-gradient(145deg,#4e398c,#28245d);
+  color:#e5c8ff;
+  font-size:36px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 3px 0 #17113c,0 0 8px #9576ff66;
+}
+
+/* MEMORY MATCH */
+#chielo-arcade .memory-board {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  max-width:290px;
+  margin:15px auto;
+}
+#chielo-arcade .memory-card {
+  aspect-ratio:1;
+  border:1px solid #bba7ff;
+  border-radius:11px;
+  background:linear-gradient(145deg,#7255b5,#3b357f);
+  color:white;
+  font-size:25px;
+  cursor:pointer;
+  box-shadow:0 4px 0 #241b55,0 0 8px #a68aff55;
+}
+#chielo-arcade .memory-card.flipped,
+#chielo-arcade .memory-card.matched {
+  background:linear-gradient(145deg,#5e9fbd,#484a9e);
+  border-color:#a6e9ff;
+}
+#chielo-arcade .memory-card.matched {
+  opacity:.65;
+  cursor:default;
+}
+
+/* WHACK A MOLE */
+#chielo-arcade .mole-board {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:9px;
+  max-width:280px;
+  margin:15px auto;
+}
+#chielo-arcade .mole-hole {
+  aspect-ratio:1;
+  border:1px solid #b5a6ff;
+  border-radius:13px;
+  background:linear-gradient(145deg,#384c91,#27265e);
+  color:white;
+  font-size:27px;
+  cursor:pointer;
+  box-shadow:0 4px 0 #18173e,0 0 9px #8874ff55;
+}
+#chielo-arcade .mole-hole.active {
+  background:linear-gradient(145deg,#b45bc7,#5c55ba);
+  box-shadow:0 4px 0 #34245e,0 0 13px #e3aaff;
+}
+
+/* SIMON SAYS */
+#chielo-arcade .simon-board {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  max-width:230px;
+  margin:18px auto;
+}
+#chielo-arcade .simon-pad {
+  aspect-ratio:1;
+  border:2px solid #ffffff99;
+  border-radius:17px;
+  cursor:pointer;
+  opacity:.72;
+  transition:.15s;
+}
+#chielo-arcade .simon-pad.lit {
+  opacity:1;
+  filter:brightness(1.6) drop-shadow(0 0 12px white);
+  transform:scale(.96);
+}
+#chielo-arcade .simon-pad:nth-child(1) {background:#e95c9d;}
+#chielo-arcade .simon-pad:nth-child(2) {background:#45c5cf;}
+#chielo-arcade .simon-pad:nth-child(3) {background:#8265dc;}
+#chielo-arcade .simon-pad:nth-child(4) {background:#e7b94e;}
+</style>
+
+<!-- SIDEBAR ARCADE -->
+<div class="arcade-machine" onclick="arcadeOpen()" role="button" aria-label="Start Mini Arcade">
+  <img src="https://basepic.com/xAp4CxZp.png" alt="Mini Arcade">
+
+  <div class="machine-screen">
+    <div class="screen-stars"></div>
+    <div class="screen-game-icons">
+      <span>🌙</span>
+      <span>⭐</span>
+      <span>🦋</span>
+    </div>
+    <div class="screen-start">START</div>
+    <div class="screen-caption">CLICK HERE TO PLAY GAMES</div>
+  </div>
+</div>
+
+<!-- POPUP -->
+<div class="arcade-overlay" id="arcadeOverlay" onclick="if(event.target===this)arcadeClose()">
+  <div class="arcade-window">
+
+    <button class="arcade-close" onclick="arcadeClose()">×</button>
+
+    <div class="arcade-title">Mini Arcade</div>
+    <div class="arcade-subtitle">CHOOSE YOUR LITTLE GAME</div>
+
+    <!-- GAME MENU -->
+    <div id="arcadeMenu" class="game-menu">
+
+      <button class="game-choice" onclick="arcadeStart('ttt')">
+        <span class="game-icon">⭕</span>
+        <strong>TIC TAC TOE</strong>
+        <small>Play vs computer</small>
+      </button>
+
+      <button class="game-choice" onclick="arcadeStart('memory')">
+        <span class="game-icon">🌙</span>
+        <strong>MEMORY MATCH</strong>
+        <small>Find matching pairs</small>
+      </button>
+
+      <button class="game-choice" onclick="arcadeStart('mole')">
+        <span class="game-icon">⭐</span>
+        <strong>WHACK-A-MOLE</strong>
+        <small>Catch the stars</small>
+      </button>
+
+      <button class="game-choice" onclick="arcadeStart('simon')">
+        <span class="game-icon">🎨</span>
+        <strong>SIMON SAYS</strong>
+        <small>Repeat the colors</small>
+      </button>
+
+    </div>
+
+    <!-- TIC TAC TOE -->
+    <div class="game-screen" id="gameTtt">
+      <div class="game-name">Tic Tac Toe</div>
+      <div class="game-message" id="tttMessage">Your turn! You are X.</div>
+
+      <div class="ttt-board" id="tttBoard">
+        <button class="ttt-cell"></button><button class="ttt-cell"></button><button class="ttt-cell"></button>
+        <button class="ttt-cell"></button><button class="ttt-cell"></button><button class="ttt-cell"></button>
+        <button class="ttt-cell"></button><button class="ttt-cell"></button><button class="ttt-cell"></button>
+      </div>
+
+      <button class="arcade-action" onclick="tttReset()">PLAY AGAIN</button>
+      <button class="arcade-action arcade-back" onclick="arcadeMenuBack()">BACK</button>
+    </div>
+
+    <!-- MEMORY MATCH -->
+    <div class="game-screen" id="gameMemory">
+      <div class="game-name">Memory Match</div>
+
+      <div class="game-info">
+        <div class="info-box">MOVES<strong id="memoryMoves">0</strong></div>
+        <div class="info-box">PAIRS<strong id="memoryPairs">0 / 8</strong></div>
+      </div>
+
+      <div class="memory-board" id="memoryBoard"></div>
+
+      <div class="game-message" id="memoryMessage">Find all 8 pairs!</div>
+
+      <button class="arcade-action" onclick="memoryReset()">RESTART</button>
+      <button class="arcade-action arcade-back" onclick="arcadeMenuBack()">BACK</button>
+    </div>
+
+    <!-- WHACK A MOLE -->
+    <div class="game-screen" id="gameMole">
+      <div class="game-name">Whack-a-Mole</div>
+
+      <div class="game-info">
+        <div class="info-box">SCORE<strong id="moleScore">0</strong></div>
+        <div class="info-box">TIME<strong id="moleTime">20</strong></div>
+      </div>
+
+      <div class="mole-board" id="moleBoard"></div>
+
+      <div class="game-message" id="moleMessage">Press START to play!</div>
+
+      <button class="arcade-action" id="moleStart" onclick="moleStart()">START GAME</button>
+      <button class="arcade-action arcade-back" onclick="arcadeMenuBack()">BACK</button>
+    </div>
+
+    <!-- SIMON SAYS -->
+    <div class="game-screen" id="gameSimon">
+      <div class="game-name">Simon Says</div>
+
+      <div class="game-info">
+        <div class="info-box">LEVEL<strong id="simonLevel">0</strong></div>
+        <div class="info-box">BEST<strong id="simonBest">0</strong></div>
+      </div>
+
+      <div class="simon-board">
+        <button class="simon-pad" data-pad="0"></button>
+        <button class="simon-pad" data-pad="1"></button>
+        <button class="simon-pad" data-pad="2"></button>
+        <button class="simon-pad" data-pad="3"></button>
+      </div>
+
+      <div class="game-message" id="simonMessage">Press START to begin!</div>
+
+      <button class="arcade-action" id="simonStart" onclick="simonStart()">START GAME</button>
+      <button class="arcade-action arcade-back" onclick="arcadeMenuBack()">BACK</button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function(){
+
+var root=document.getElementById("chielo-arcade");
+if(!root || root.dataset.ready==="yes")return;
+root.dataset.ready="yes";
+
+var overlay=root.querySelector("#arcadeOverlay");
+var menu=root.querySelector("#arcadeMenu");
+var screens=["ttt","memory","mole","simon"];
+
+var memoryTimeout=null;
+var moleTimer=null;
+var moleInterval=null;
+var simonTimeout=null;
+var moleRunning=false;
+var simonPlaying=false;
+
+window.arcadeOpen=function(){
+  overlay.classList.add("open");
+};
+
+window.arcadeClose=function(){
+  overlay.classList.remove("open");
+  stopMole();
+  stopSimon();
+};
+
+window.arcadeStart=function(game){
+  stopMole();
+  stopSimon();
+  clearTimeout(memoryTimeout);
+
+  menu.style.display="none";
+
+  screens.forEach(function(s){
+    root.querySelector("#game"+s[0].toUpperCase()+s.slice(1)).classList.remove("active");
+  });
+
+  root.querySelector("#game"+game[0].toUpperCase()+game.slice(1)).classList.add("active");
+
+  if(game==="ttt")tttReset();
+  if(game==="memory")memoryReset();
+  if(game==="mole")moleReset();
+  if(game==="simon")simonReset();
+};
+
+window.arcadeMenuBack=function(){
+  stopMole();
+  stopSimon();
+  clearTimeout(memoryTimeout);
+
+  screens.forEach(function(s){
+    root.querySelector("#game"+s[0].toUpperCase()+s.slice(1)).classList.remove("active");
+  });
+
+  menu.style.display="grid";
+};
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape")arcadeClose();
+});
+
+/* TIC TAC TOE */
+var board=[];
+var done=false;
+var cells=root.querySelectorAll("#tttBoard button");
+
+var wins=[
+  [0,1,2],[3,4,5],[6,7,8],
+  [0,3,6],[1,4,7],[2,5,8],
+  [0,4,8],[2,4,6]
+];
+
+function winner(){
+  for(var w of wins){
+    if(board[w[0]]&&board[w[0]]===board[w[1]]&&board[w[1]]===board[w[2]])return board[w[0]];
+  }
+  return board.every(Boolean)?"draw":null;
+}
+
+function updateTtt(){
+  cells.forEach(function(c,i){
+    c.textContent=board[i]||"";
+    c.disabled=!!board[i]||done;
+  });
+}
+
+function checkTtt(){
+  var r=winner();
+  if(!r)return false;
+
+  done=true;
+
+  root.querySelector("#tttMessage").textContent=
+    r==="draw"?"It's a tie!":r==="X"?"You win!":"Computer wins!";
+
+  updateTtt();
+  return true;
+}
+
+window.tttReset=function(){
+  board=Array(9).fill("");
+  done=false;
+
+  root.querySelector("#tttMessage").textContent="Your turn! You are X.";
+  updateTtt();
+};
+
+function computerMove(){
+  if(done || !root.querySelector("#gameTtt").classList.contains("active"))return;
+
+  var free=board.map((v,i)=>v===""?i:-1).filter(i=>i>=0);
+
+  function findMove(p){
+    for(var i of free){
+      board[i]=p;
+      var won=winner()===p;
+      board[i]="";
+      if(won)return i;
+    }
+    return null;
+  }
+
+  var move=findMove("O");
+
+  if(move===null)move=findMove("X");
+  if(move===null&&board[4]==="")move=4;
+  if(move===null)move=free[Math.floor(Math.random()*free.length)];
+  if(move===undefined)return;
+
+  board[move]="O";
+  updateTtt();
+
+  if(!checkTtt()){
+    root.querySelector("#tttMessage").textContent="Your turn!";
+  }
+}
+
+cells.forEach(function(c,i){
+  c.addEventListener("click",function(){
+    if(done||board[i])return;
+
+    board[i]="X";
+    updateTtt();
+
+    if(!checkTtt()){
+      root.querySelector("#tttMessage").textContent="Computer is playing...";
+      setTimeout(computerMove,350);
+    }
+  });
+});
+
+/* MEMORY MATCH */
+var symbols=[
+  String.fromCodePoint(0x1F319),
+  String.fromCodePoint(0x2B50),
+  String.fromCodePoint(0x1FA90),
+  String.fromCodePoint(0x1F338),
+  String.fromCodePoint(0x1F49C),
+  String.fromCodePoint(0x1F98B),
+  String.fromCodePoint(0x1F308),
+  String.fromCodePoint(0x1F48E)
+];
+
+var deck=[];
+var first=null;
+var locked=false;
+var moves=0;
+var pairs=0;
+
+window.memoryReset=function(){
+  clearTimeout(memoryTimeout);
+
+  first=null;
+  locked=false;
+  moves=0;
+  pairs=0;
+
+  deck=symbols.concat(symbols);
+  deck.sort(()=>Math.random()-.5);
+
+  root.querySelector("#memoryMoves").textContent="0";
+  root.querySelector("#memoryPairs").textContent="0 / 8";
+  root.querySelector("#memoryMessage").textContent="Find all 8 pairs!";
+
+  var holder=root.querySelector("#memoryBoard");
+  holder.innerHTML="";
+
+  deck.forEach(function(s){
+    var b=document.createElement("button");
+    b.className="memory-card";
+    b.textContent="?";
+    b.dataset.symbol=s;
+    b.addEventListener("click",function(){
+      flip(b);
+    });
+    holder.appendChild(b);
+  });
+};
+
+function flip(card){
+  if(locked||card.classList.contains("flipped")||card.classList.contains("matched"))return;
+
+  card.classList.add("flipped");
+  card.textContent=card.dataset.symbol;
+
+  if(!first){
+    first=card;
+    return;
+  }
+
+  moves++;
+  root.querySelector("#memoryMoves").textContent=moves;
+
+  if(first.dataset.symbol===card.dataset.symbol){
+    first.classList.add("matched");
+    card.classList.add("matched");
+
+    first=null;
+    pairs++;
+
+    root.querySelector("#memoryPairs").textContent=pairs+" / 8";
+
+    if(pairs===8){
+      root.querySelector("#memoryMessage").textContent="You found every pair!";
+    }
+
+  }else{
+    locked=true;
+    var previous=first;
+
+    memoryTimeout=setTimeout(function(){
+      previous.classList.remove("flipped");
+      card.classList.remove("flipped");
+
+      previous.textContent="?";
+      card.textContent="?";
+
+      first=null;
+      locked=false;
+    },850);
+  }
+}
+
+/* WHACK A MOLE */
+var score=0;
+var time=20;
+var active=-1;
+
+function buildMoles(){
+  var holder=root.querySelector("#moleBoard");
+  holder.innerHTML="";
+
+  for(var i=0;i<9;i++){
+    var b=document.createElement("button");
+    b.className="mole-hole";
+    b.dataset.index=i;
+
+    b.addEventListener("click",function(){
+      if(!moleRunning||Number(this.dataset.index)!==active)return;
+
+      score++;
+      root.querySelector("#moleScore").textContent=score;
+      showMole();
+    });
+
+    holder.appendChild(b);
+  }
+}
+
+function showMole(){
+  var holes=root.querySelectorAll("#moleBoard button");
+
+  holes.forEach(h=>{
+    h.classList.remove("active");
+    h.textContent="";
+  });
+
+  active=Math.floor(Math.random()*9);
+  holes[active].classList.add("active");
+  holes[active].textContent=String.fromCodePoint(0x2B50);
+}
+
+function stopMole(){
+  clearInterval(moleTimer);
+  clearInterval(moleInterval);
+  moleRunning=false;
+}
+
+function moleReset(){
+  stopMole();
+
+  score=0;
+  time=20;
+  active=-1;
+
+  root.querySelector("#moleScore").textContent="0";
+  root.querySelector("#moleTime").textContent="20";
+  root.querySelector("#moleMessage").textContent="Press START to play!";
+  root.querySelector("#moleStart").textContent="START GAME";
+
+  buildMoles();
+}
+
+window.moleStart=function(){
+  stopMole();
+
+  score=0;
+  time=20;
+  moleRunning=true;
+
+  root.querySelector("#moleScore").textContent="0";
+  root.querySelector("#moleTime").textContent="20";
+  root.querySelector("#moleMessage").textContent="Catch the stars!";
+  root.querySelector("#moleStart").textContent="PLAY AGAIN";
+
+  showMole();
+
+  moleInterval=setInterval(showMole,850);
+
+  moleTimer=setInterval(function(){
+    time--;
+    root.querySelector("#moleTime").textContent=time;
+
+    if(time<=0){
+      stopMole();
+      active=-1;
+
+      root.querySelectorAll("#moleBoard button").forEach(h=>{
+        h.classList.remove("active");
+        h.textContent="";
+      });
+
+      root.querySelector("#moleMessage").textContent="Time's up! Score: "+score;
+    }
+  },1000);
+};
+
+/* SIMON SAYS */
+var simonSequence=[];
+var simonStep=0;
+var simonLevel=0;
+var simonBest=0;
+
+var simonPads=root.querySelectorAll(".simon-pad");
+
+function stopSimon(){
+  clearTimeout(simonTimeout);
+  simonPlaying=false;
+
+  simonPads.forEach(p=>p.classList.remove("lit"));
+}
+
+function simonReset(){
+  stopSimon();
+
+  simonSequence=[];
+  simonStep=0;
+  simonLevel=0;
+
+  root.querySelector("#simonLevel").textContent="0";
+  root.querySelector("#simonBest").textContent=simonBest;
+  root.querySelector("#simonMessage").textContent="Press START to begin!";
+  root.querySelector("#simonStart").textContent="START GAME";
+}
+
+function simonFlash(index){
+  simonPads[index].classList.add("lit");
+
+  simonTimeout=setTimeout(function(){
+    simonPads[index].classList.remove("lit");
+  },380);
+}
+
+function simonShowSequence(){
+  simonPlaying=false;
+
+  var i=0;
+
+  function next(){
+    if(i>=simonSequence.length){
+      simonPlaying=true;
+      simonStep=0;
+      root.querySelector("#simonMessage").textContent="Your turn! Repeat the colors.";
+      return;
+    }
+
+    simonFlash(simonSequence[i]);
+    i++;
+
+    simonTimeout=setTimeout(next,650);
+  }
+
+  simonTimeout=setTimeout(next,500);
+}
+
+function simonNext(){
+  simonSequence.push(Math.floor(Math.random()*4));
+  simonLevel=simonSequence.length;
+
+  root.querySelector("#simonLevel").textContent=simonLevel;
+  root.querySelector("#simonMessage").textContent="Watch the colors...";
+
+  simonShowSequence();
+}
+
+window.simonStart=function(){
+  stopSimon();
+
+  simonSequence=[];
+  simonStep=0;
+  simonLevel=0;
+
+  root.querySelector("#simonLevel").textContent="0";
+  root.querySelector("#simonStart").textContent="RESTART";
+
+  simonNext();
+};
+
+simonPads.forEach(function(p){
+  p.addEventListener("click",function(){
+    if(!simonPlaying)return;
+
+    var chosen=Number(this.dataset.pad);
+    simonFlash(chosen);
+
+    if(chosen!==simonSequence[simonStep]){
+      stopSimon();
+
+      root.querySelector("#simonMessage").textContent="Oops! Game over. Level: "+simonLevel;
+
+      if(simonLevel>simonBest)simonBest=simonLevel;
+
+      root.querySelector("#simonBest").textContent=simonBest;
+      return;
+    }
+
+    simonStep++;
+
+    if(simonStep===simonSequence.length){
+      simonPlaying=false;
+
+      if(simonLevel>simonBest)simonBest=simonLevel;
+
+      root.querySelector("#simonBest").textContent=simonBest;
+      root.querySelector("#simonMessage").textContent="Great job! Next level...";
+
+      simonTimeout=setTimeout(simonNext,750);
+    }
+  });
+});
+
+})();
+</script>
+
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

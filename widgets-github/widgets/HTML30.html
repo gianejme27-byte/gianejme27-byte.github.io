@@ -1,0 +1,555 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML30</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="rcq-v2">
+  <div class="rcq-frame">
+    <div class="rcq-paper">
+      <div class="rcq-kicker">a little personality investigation...</div>
+      <div class="rcq-title">Which ROMCOM<br>Character Are You?</div>
+      <div class="rcq-ornament">✳　✧　✳</div>
+
+      <div class="rcq-progress">
+        <span id="rcq-progress-text">QUESTION 1 OF 10</span>
+        <div class="rcq-progress-track">
+          <div id="rcq-progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="rcq-question-area">
+        <div id="rcq-question" class="rcq-question"></div>
+        <div id="rcq-answers" class="rcq-answers"></div>
+      </div>
+
+      <div id="rcq-result" class="rcq-result" style="display:none;">
+        <div class="rcq-result-label">YOUR ROMCOM ALTER EGO</div>
+        <div id="rcq-character" class="rcq-character"></div>
+        <div id="rcq-film" class="rcq-film"></div>
+        <div class="rcq-divider">✧ ───────── ✧</div>
+        <div id="rcq-description" class="rcq-description"></div>
+        <div id="rcq-traits" class="rcq-traits"></div>
+        <div class="rcq-signature">xoxo, your romcom era</div>
+        <button id="rcq-restart" class="rcq-restart" type="button">Take it again ↻</button>
+      </div>
+
+      <div class="rcq-footer">✧　you know you love me　✧</div>
+    </div>
+  </div>
+</div>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+#rcq-v2,
+#rcq-v2 * {
+  box-sizing: border-box;
+}
+
+#rcq-v2 {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 7px;
+  background-image: url('https://basepic.com/ViQU83JJ.jpg');
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #e5c9a0;
+  color: #d66b91;
+}
+
+#rcq-v2 .rcq-frame {
+  padding: 7px;
+  background: rgba(255,250,225,.94);
+  border: 1px solid #f0dfa9;
+}
+
+#rcq-v2 .rcq-paper {
+  padding: 7px 8px 6px;
+  background: #fff9e8;
+  border: 1px solid #f0e2b8;
+  text-align: center;
+}
+
+#rcq-v2 .rcq-kicker {
+  margin: 0 0 5px;
+  color: #cf8298;
+  font-family: 'Caveat', cursive;
+  font-size: 12px;
+  line-height: 1.1;
+  letter-spacing: .35px;
+}
+
+#rcq-v2 .rcq-title {
+  margin: 0;
+  padding: 8px 4px;
+  background: #f5df91;
+  border: 1px solid #e8cd75;
+  border-radius: 3px;
+  color: #d45f8b;
+  font-family: 'Henny Penny', cursive;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-shadow: 0 1px 1px rgba(255,255,255,.5);
+  box-shadow: 0 2px 0 #e5ce85;
+}
+
+#rcq-v2 .rcq-ornament {
+  margin: 5px 0 7px;
+  color: #d58b9e;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+
+#rcq-v2 .rcq-progress {
+  margin: 0 0 8px;
+  text-align: left;
+}
+
+#rcq-v2 #rcq-progress-text {
+  display: block;
+  margin-bottom: 3px;
+  color: #ce8298;
+  font-family: 'Love Ya Like A Sister', cursive;
+  font-size: 8px;
+  letter-spacing: .5px;
+}
+
+#rcq-v2 .rcq-progress-track {
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  background: #f1e8ce;
+  border-radius: 10px;
+}
+
+#rcq-v2 #rcq-progress-fill {
+  width: 10%;
+  height: 100%;
+  background: #dc91a9;
+  border-radius: 10px;
+  transition: width .25s ease;
+}
+
+#rcq-v2 .rcq-question {
+  margin: 0 0 7px;
+  color: #cf668e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+#rcq-v2 .rcq-answers {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#rcq-v2 .rcq-answer {
+  display: block;
+  width: 100%;
+  padding: 6px 7px;
+  background: #f8edc9;
+  border: 1px solid #eddda7;
+  border-radius: 3px;
+  color: #cf668e;
+  font-family: 'Love Ya Like A Sister', cursive;
+  font-size: 10px;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+
+#rcq-v2 .rcq-answer:hover {
+  background: #f5e2a7;
+  border-color: #e4c879;
+}
+
+#rcq-v2 .rcq-result {
+  padding-top: 1px;
+}
+
+#rcq-v2 .rcq-result-label {
+  margin: 0 0 4px;
+  color: #ce8298;
+  font-family: 'Love Ya Like A Sister', cursive;
+  font-size: 8px;
+  letter-spacing: .4px;
+}
+
+#rcq-v2 .rcq-character {
+  margin: 0 0 3px;
+  color: #d45f8b;
+  font-family: 'Henny Penny', cursive;
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+#rcq-v2 .rcq-film {
+  margin: 0 0 5px;
+  color: #c77a91;
+  font-family: 'Caveat', cursive;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+#rcq-v2 .rcq-divider {
+  margin: 4px 0 6px;
+  color: #d9b96d;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+#rcq-v2 .rcq-description {
+  margin: 0 auto 8px;
+  max-width: 240px;
+  color: #bd7189;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+#rcq-v2 .rcq-traits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin: 0 0 7px;
+  padding: 5px 3px;
+  background: #f8edc9;
+  border: 1px solid #eddda7;
+  border-radius: 4px;
+}
+
+#rcq-v2 .rcq-trait {
+  display: inline-block;
+  padding: 3px 5px;
+  background: #fff9e8;
+  border: 1px solid #eddda7;
+  border-radius: 3px;
+  color: #ce718f;
+  font-family: 'Love Ya Like A Sister', cursive;
+  font-size: 8px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+#rcq-v2 .rcq-signature {
+  margin: 2px 0 7px;
+  color: #ce8298;
+  font-family: 'Caveat', cursive;
+  font-size: 18px;
+  line-height: 1;
+}
+
+#rcq-v2 .rcq-restart {
+  padding: 5px 12px;
+  background: #f5df91;
+  border: 1px solid #e8cd75;
+  border-radius: 3px;
+  color: #d45f8b;
+  font-family: 'Love Ya Like A Sister', cursive;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+#rcq-v2 .rcq-footer {
+  margin: 8px 0 0;
+  padding-top: 5px;
+  border-top: 1px solid #f0e2b8;
+  color: #ce8298;
+  font-family: 'Caveat', cursive;
+  font-size: 12px;
+  line-height: 1;
+}
+</style>
+
+<script>
+(function () {
+  var root = document.getElementById('rcq-v2');
+  if (!root || root.getAttribute('data-ready') === 'true') return;
+  root.setAttribute('data-ready', 'true');
+
+  var questions = [
+    {
+      q: "What's your dream first date?",
+      a: [
+        ["A cute little café and endless conversations", "Kathleen Kelly"],
+        ["A fancy dinner with a beautiful view", "Blair Waldorf"],
+        ["A fun day at an amusement park", "Jenna Rink"],
+        ["A spontaneous road trip together", "Amanda Woods"],
+        ["A movie night with lots of popcorn", "Bridget Jones"]
+      ]
+    },
+    {
+      q: "Pick your favorite romantic gesture.",
+      a: [
+        ["Receiving a handwritten love letter", "Andie Walsh"],
+        ["Someone remembering the tiniest details", "Mia Thermopolis"],
+        ["A surprise bouquet of flowers", "Mary Fiore"],
+        ["A grand romantic surprise", "Vivian Ward"],
+        ["Someone making me laugh all day", "Elle Woods"]
+      ]
+    },
+    {
+      q: "Which outfit would you wear on a special day?",
+      a: [
+        ["A pretty pink dress and cute heels", "Cher Horowitz"],
+        ["A classy outfit with elegant accessories", "Blair Waldorf"],
+        ["A cozy sweater and my favorite jeans", "Kathleen Kelly"],
+        ["A trendy outfit that makes me feel confident", "Andie Anderson"],
+        ["Something unique that shows my personality", "Andie Walsh"]
+      ]
+    },
+    {
+      q: "Choose your perfect flower.",
+      a: [
+        ["Soft pink roses", "Mary Fiore"],
+        ["White tulips", "Mia Thermopolis"],
+        ["Pretty little daisies", "Jenna Rink"],
+        ["Red roses, always classic", "Vivian Ward"],
+        ["Wildflowers picked on a sunny day", "Amanda Woods"]
+      ]
+    },
+    {
+      q: "What would make you fall for someone?",
+      a: [
+        ["Their sense of humor", "Bridget Jones"],
+        ["How thoughtful they are", "Kathleen Kelly"],
+        ["Their confidence and ambition", "Andie Anderson"],
+        ["The way they support my dreams", "Elle Woods"],
+        ["Their mysterious and clever personality", "Kat Stratford"]
+      ]
+    },
+    {
+      q: "Choose a perfect little weekend activity.",
+      a: [
+        ["Shopping for cute things with my friends", "Cher Horowitz"],
+        ["Baking cookies and watching movies", "Jenna Rink"],
+        ["Visiting a bookstore and getting coffee", "Kathleen Kelly"],
+        ["Getting dressed up for a lovely event", "Regina George"],
+        ["Exploring a new town", "Amanda Woods"]
+      ]
+    },
+    {
+      q: "What's your favorite kind of love story?",
+      a: [
+        ["Friends who slowly fall in love", "Kat Stratford"],
+        ["Two people who meet by chance", "Vivian Ward"],
+        ["A sweet love that feels like home", "Mia Thermopolis"],
+        ["A little enemies-to-lovers magic", "Andie Anderson"],
+        ["A fairytale romance with a happy ending", "Blair Waldorf"]
+      ]
+    },
+    {
+      q: "Pick something you'd love to find in your mailbox.",
+      a: [
+        ["A sweet handwritten postcard", "Andie Walsh"],
+        ["A cute invitation to a date", "Mary Fiore"],
+        ["A thoughtful little gift", "Elle Woods"],
+        ["A letter from someone special", "Bridget Jones"],
+        ["A surprise package from my best friend", "Regina George"]
+      ]
+    },
+    {
+      q: "Which little thing feels the most magical?",
+      a: [
+        ["Dancing in the rain", "Jenna Rink"],
+        ["Watching the sunset with someone", "Amanda Woods"],
+        ["Finding a book that feels like it was written for me", "Kathleen Kelly"],
+        ["Getting ready for a special occasion", "Andy Sachs"],
+        ["Laughing until my cheeks hurt", "Cher Horowitz"]
+      ]
+    },
+    {
+      q: "If your life were a romcom, what would the ending look like?",
+      a: [
+        ["A dreamy kiss under the stars", "Vivian Ward"],
+        ["A happy life doing what I love", "Andy Sachs"],
+        ["A cozy home filled with laughter", "Kathleen Kelly"],
+        ["A beautiful new chapter and endless adventures", "Amanda Woods"],
+        ["Finding my person while staying true to myself", "Kat Stratford"]
+      ]
+    }
+  ];
+
+  var characters = {
+    "Andie Anderson": {
+      film: "How to Lose a Guy in 10 Days (2003)",
+      desc: "Charming, witty, and ambitious. You have a playful personality, a sharp mind, and a way of making ordinary moments unforgettable.",
+      traits: ["witty", "ambitious", "charming"]
+    },
+    "Cher Horowitz": {
+      film: "Clueless (1995)",
+      desc: "Fashionable, cheerful, and effortlessly sociable. You love beautiful things, enjoy helping others, and have a much bigger heart than people expect.",
+      traits: ["fashionable", "optimistic", "kind-hearted"]
+    },
+    "Blair Waldorf": {
+      film: "Gossip Girl (TV Series)",
+      desc: "Ambitious, clever, and sophisticated. You have high standards, know what you want, and always bring a little elegance wherever you go.",
+      traits: ["ambitious", "elegant", "strategic"]
+    },
+    "Regina George": {
+      film: "Mean Girls (2004)",
+      desc: "Confident, magnetic, and unforgettable. You have a strong presence, know your own style, and are never afraid to stand out.",
+      traits: ["confident", "bold", "charismatic"]
+    },
+    "Andy Sachs": {
+      film: "The Devil Wears Prada (2006)",
+      desc: "Hardworking, curious, and determined. You are always learning, growing, and discovering what truly matters to you.",
+      traits: ["determined", "independent", "curious"]
+    },
+    "Elle Woods": {
+      film: "Legally Blonde (2001)",
+      desc: "Bubbly, intelligent, and full of positivity. You never let anyone underestimate you, and you prove that kindness and ambition go together.",
+      traits: ["bubbly", "intelligent", "determined"]
+    },
+    "Bridget Jones": {
+      film: "Bridget Jones's Diary (2001)",
+      desc: "Funny, genuine, and wonderfully relatable. You embrace your imperfections, appreciate the little things, and never give up on love.",
+      traits: ["funny", "genuine", "romantic"]
+    },
+    "Vivian Ward": {
+      film: "Pretty Woman (1990)",
+      desc: "Warm, confident, and full of personality. You have a generous heart, a playful spirit, and the courage to dream of something more.",
+      traits: ["warm-hearted", "confident", "spirited"]
+    },
+    "Jenna Rink": {
+      film: "13 Going on 30 (2004)",
+      desc: "Playful, bubbly, and full of wonder. You love having fun, appreciate your friendships, and never lose your youthful sense of joy.",
+      traits: ["playful", "sunny", "friendly"]
+    },
+    "Mia Thermopolis": {
+      film: "The Princess Diaries (2001)",
+      desc: "Sweet, thoughtful, and a little shy. You may not always see your own potential, but you have a lovely heart and a special kind of strength.",
+      traits: ["sweet", "thoughtful", "gentle"]
+    },
+    "Kat Stratford": {
+      film: "10 Things I Hate About You (1999)",
+      desc: "Independent, outspoken, and intelligent. You have your own opinions, value authenticity, and never feel the need to follow everyone else.",
+      traits: ["independent", "intellectual", "honest"]
+    },
+    "Andie Walsh": {
+      film: "Pretty in Pink (1986)",
+      desc: "Creative, authentic, and wonderfully individual. You appreciate the beauty in little details and are never afraid to express your personality.",
+      traits: ["creative", "unique", "authentic"]
+    },
+    "Amanda Woods": {
+      film: "The Holiday (2006)",
+      desc: "Independent, spontaneous, and quietly sentimental. You have a strong personality, but deep down you appreciate genuine connections and new beginnings.",
+      traits: ["independent", "spontaneous", "thoughtful"]
+    },
+    "Mary Fiore": {
+      film: "The Wedding Planner (2001)",
+      desc: "Organized, caring, and romantic. You love making special moments happen for others, even when your own love story gets a little complicated.",
+      traits: ["organized", "caring", "romantic"]
+    },
+    "Kathleen Kelly": {
+      film: "You've Got Mail (1998)",
+      desc: "Gentle, thoughtful, and sentimental. You find magic in everyday moments, love meaningful conversations, and believe in the little things.",
+      traits: ["gentle", "bookish", "sentimental"]
+    }
+  };
+
+  var current = 0;
+  var scores = {};
+
+  var questionEl = root.querySelector('#rcq-question');
+  var answersEl = root.querySelector('#rcq-answers');
+  var progressText = root.querySelector('#rcq-progress-text');
+  var progressFill = root.querySelector('#rcq-progress-fill');
+  var questionArea = root.querySelector('#rcq-question-area');
+  var resultArea = root.querySelector('#rcq-result');
+  var progressArea = root.querySelector('.rcq-progress');
+
+  function showQuestion() {
+    var item = questions[current];
+
+    progressText.textContent = 'QUESTION ' + (current + 1) + ' OF 10';
+    progressFill.style.width = (((current + 1) / 10) * 100) + '%';
+    questionEl.textContent = item.q;
+    answersEl.innerHTML = '';
+
+    item.a.forEach(function (answer) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'rcq-answer';
+      button.textContent = answer[0];
+
+      button.addEventListener('click', function () {
+        scores[answer[1]] = (scores[answer[1]] || 0) + 1;
+        current++;
+
+        if (current < questions.length) {
+          showQuestion();
+        } else {
+          showResult();
+        }
+      });
+
+      answersEl.appendChild(button);
+    });
+  }
+
+  function showResult() {
+    var winner = '';
+    var highest = -1;
+
+    Object.keys(scores).forEach(function (name) {
+      if (scores[name] > highest) {
+        highest = scores[name];
+        winner = name;
+      }
+    });
+
+    var character = characters[winner];
+
+    questionArea.style.display = 'none';
+    progressArea.style.display = 'none';
+    resultArea.style.display = 'block';
+
+    root.querySelector('#rcq-character').textContent = winner;
+    root.querySelector('#rcq-film').textContent = character.film;
+    root.querySelector('#rcq-description').textContent = character.desc;
+
+    var traitsEl = root.querySelector('#rcq-traits');
+    traitsEl.innerHTML = '';
+
+    character.traits.forEach(function (trait) {
+      var tag = document.createElement('span');
+      tag.className = 'rcq-trait';
+      tag.textContent = trait;
+      traitsEl.appendChild(tag);
+    });
+  }
+
+  root.querySelector('#rcq-restart').addEventListener('click', function () {
+    current = 0;
+    scores = {};
+    resultArea.style.display = 'none';
+    questionArea.style.display = 'block';
+    progressArea.style.display = 'block';
+    showQuestion();
+  });
+
+  showQuestion();
+})();
+</script>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

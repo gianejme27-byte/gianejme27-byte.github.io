@@ -1,0 +1,1010 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML18</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chielo-sms-widget">
+<style>
+#chielo-sms-widget{--sms-pink:#e9a9c0;--sms-dark:#a95778;--sms-light:#fff4f7;--sms-cream:#fffaf4;--sms-text:#684d59;--sms-blue:#8bb7df;font-family:Arial,Helvetica,sans-serif;color:var(--sms-text)}
+#chielo-sms-widget *{box-sizing:border-box}
+#chielo-sms-widget .phone-launcher{position:relative;width:100%;max-width:230px;margin:15px auto;padding:0;display:block;border:0;background:transparent;cursor:pointer;transition:transform .25s ease,filter .25s ease;animation:phoneFloat 3.5s ease-in-out infinite}
+#chielo-sms-widget .phone-launcher:hover{filter:drop-shadow(0 10px 12px rgba(164,80,117,.34))}
+#chielo-sms-widget .phone-launcher:hover .phone-shell{animation:phoneHoverBounce .72s ease-in-out infinite;transform-origin:center bottom}
+@keyframes phoneHoverBounce{0%,100%{transform:translateY(0) scale(1)}28%{transform:translateY(-10px) scale(1.025)}48%{transform:translateY(1px) scale(.995)}68%{transform:translateY(-5px) scale(1.012)}84%{transform:translateY(0) scale(1)}}
+@keyframes phoneFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+#chielo-sms-widget .phone-shell{width:100%;display:block;position:relative}
+#chielo-sms-widget .phone-shell>img{width:100%;height:auto;display:block}
+#chielo-sms-widget .phone-screen-preview{position:absolute;left:16%;right:12%;top:11%;bottom:44%;overflow:hidden;background:#fffafd;border-radius:5px;display:flex;flex-direction:column;text-align:left;box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),inset 0 0 9px rgba(80,40,55,.10)}
+#chielo-sms-widget .preview-status{height:13px;min-height:13px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 7px;font-size:7px;font-weight:bold;color:#765567;background:linear-gradient(#fff,#f9edf2)}
+#chielo-sms-widget .preview-top{height:23px;min-height:23px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:bold;color:#80536a;background:linear-gradient(180deg,#fff,#f4dce6);border-top:1px solid #fff;border-bottom:1px solid #dcbac9}
+#chielo-sms-widget .preview-contact{display:flex;align-items:center;gap:5px;min-height:0;flex:1;padding:4px 6px;border-bottom:1px solid #efdee5;background:linear-gradient(90deg,#fff,#fff9fb);overflow:hidden}
+#chielo-sms-widget .preview-contact:nth-child(even){background:linear-gradient(90deg,#fff7fa,#fff)}
+#chielo-sms-widget .preview-avatar{width:19px;height:19px;min-width:19px;flex-shrink:0;border-radius:50%;background:linear-gradient(145deg,#f7d8e4,#d69ab2);display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:bold;color:#fff;overflow:hidden;border:1px solid #fff;box-shadow:0 1px 3px rgba(125,76,96,.2)}
+#chielo-sms-widget .preview-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+#chielo-sms-widget .preview-contact-info{min-width:0;flex:1;overflow:hidden}
+#chielo-sms-widget .preview-contact-name{display:block;font-size:8px;line-height:1.2;font-weight:bold;color:#795367;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#chielo-sms-widget .preview-contact-message{display:block;margin-top:2px;font-size:7px;line-height:1.2;color:#a18a94;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#chielo-sms-widget .preview-time{flex-shrink:0;align-self:flex-start;padding-top:1px;font-size:6px;color:#a28a95;white-space:nowrap}
+#chielo-sms-widget .preview-bottom{height:20px;min-height:20px;flex-shrink:0;display:flex;align-items:center;justify-content:center;padding:3px;background:linear-gradient(#fff,#f0dce5);border-top:1px solid #e5cbd5;text-align:center;font-size:7px;font-weight:bold;color:#a36c84}
+#chielo-sms-widget .sms-overlay{position:fixed;inset:0;z-index:999999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(40,25,35,.60);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#chielo-sms-widget .sms-overlay.open{display:flex;animation:smsFade .25s ease}
+@keyframes smsFade{from{opacity:0}to{opacity:1}}
+#chielo-sms-widget .sms-window{position:relative;width:100%;max-width:760px;height:min(720px,90vh);background:#fff9fb;border:1px solid #fff;border-radius:19px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 25px 70px rgba(35,15,25,.35),inset 0 1px 0 #fff;animation:smsPop .3s ease}
+@keyframes smsPop{from{transform:translateY(18px) scale(.97)}to{transform:translateY(0) scale(1)}}
+#chielo-sms-widget .sms-topbar{min-height:48px;padding:8px 13px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(180deg,#fff,#f4dce6 55%,#eac4d3);border-bottom:1px solid #d7aabc;box-shadow:inset 0 1px 0 #fff}
+#chielo-sms-widget .sms-brand{font-size:13px;font-weight:bold;letter-spacing:.5px;color:#815268;text-shadow:0 1px 0 #fff}
+#chielo-sms-widget .chrome-button{border:1px solid #c99bae;border-radius:20px;padding:6px 13px;background:linear-gradient(180deg,#fff,#f5e1e9 48%,#e8c3d1);color:#80536a;font-size:11px;font-weight:bold;box-shadow:inset 0 1px 0 #fff,0 2px 3px rgba(111,64,83,.15);cursor:pointer;transition:.18s ease}
+#chielo-sms-widget .chrome-button:hover{background:linear-gradient(180deg,#fff,#f9d8e5 50%,#dfa9bf);transform:translateY(-1px)}
+#chielo-sms-widget .chrome-button:active{transform:translateY(1px)}
+#chielo-sms-widget .sms-body{display:flex;flex:1;min-height:0;background:#fff9fb}
+#chielo-sms-widget .sms-inbox{width:255px;flex-shrink:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#fffafd,#fff1f6);border-right:1px solid #ead2dc;min-height:0}
+#chielo-sms-widget .inbox-heading{padding:14px 13px 10px;font-size:19px;font-weight:bold;color:#81536a;text-shadow:0 1px #fff}
+#chielo-sms-widget .inbox-subheading{padding:0 13px 10px;font-size:10px;color:#aa8b99;border-bottom:1px solid #ecd9e1}
+#chielo-sms-widget .contact-list{flex:1;overflow-y:auto;min-height:0}
+#chielo-sms-widget .contact-item{display:flex;align-items:center;gap:9px;width:100%;padding:10px 11px;border:0;border-bottom:1px solid #f0e0e7;background:transparent;text-align:left;cursor:pointer;color:#765666;transition:background .18s ease}
+#chielo-sms-widget .contact-item:hover{background:#fbe7ef}
+#chielo-sms-widget .contact-item.active{background:linear-gradient(90deg,#f6dce6,#fcecf2);box-shadow:inset 3px 0 #c77f9c}
+#chielo-sms-widget .contact-avatar{width:35px;height:35px;flex-shrink:0;border-radius:50%;background:linear-gradient(145deg,#f7d8e4,#d69ab2);color:white;font-size:12px;font-weight:bold;display:flex;align-items:center;justify-content:center;overflow:hidden;border:2px solid #fff;box-shadow:0 1px 4px rgba(125,76,96,.18)}
+#chielo-sms-widget .contact-avatar img{width:100%;height:100%;object-fit:cover}
+#chielo-sms-widget .contact-details{min-width:0;flex:1}
+#chielo-sms-widget .contact-name{font-size:12px;font-weight:bold;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#chielo-sms-widget .contact-last-message{font-size:10px;color:#a38a96;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#chielo-sms-widget .contact-time{font-size:9px;color:#ad929e;align-self:flex-start;white-space:nowrap}
+#chielo-sms-widget .sms-chat{flex:1;min-width:0;display:flex;flex-direction:column;background:radial-gradient(ellipse at top,rgba(255,255,255,.9),transparent 70%),#fff9fb}
+#chielo-sms-widget .chat-header{min-height:62px;padding:10px 15px;display:flex;align-items:center;gap:10px;background:linear-gradient(#fff,#f9eaf0);border-bottom:1px solid #ead3dc;box-shadow:0 2px 5px rgba(130,77,100,.06)}
+#chielo-sms-widget .chat-person-name{font-size:14px;font-weight:bold;color:#805269}
+#chielo-sms-widget .chat-person-status{font-size:10px;color:#ad8c9b;margin-top:3px}
+#chielo-sms-widget .chat-tools{margin-left:auto;display:flex;gap:6px}
+#chielo-sms-widget .chat-tools button{padding:6px 9px;font-size:10px}
+#chielo-sms-widget .chat-messages{flex:1;min-height:0;overflow-y:auto;padding:17px 15px;display:flex;flex-direction:column;gap:8px;background-image:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.45))}
+#chielo-sms-widget .date-divider{align-self:center;margin:4px 0 10px;padding:5px 12px;border:1px solid #ecd8e1;border-radius:15px;background:linear-gradient(#fff,#f6e9ee);color:#a08090;font-size:10px;box-shadow:0 1px 2px rgba(100,60,80,.06)}
+#chielo-sms-widget .message-row{display:flex;flex-direction:column;max-width:78%;align-self:flex-start}
+#chielo-sms-widget .message-row.sent{align-self:flex-end}
+#chielo-sms-widget .message-bubble{padding:9px 12px;border-radius:16px;font-size:12px;line-height:1.45;overflow-wrap:anywhere;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 1px 2px rgba(80,50,65,.10)}
+#chielo-sms-widget .message-row.received .message-bubble{background:linear-gradient(180deg,#fff,#f3e8ed);border:1px solid #e4d0d9;color:#715461;border-bottom-left-radius:5px}
+#chielo-sms-widget .message-row.sent .message-bubble{background:linear-gradient(180deg,#b9d8f2,#83b2df);border:1px solid #76a4cf;color:#fff;border-bottom-right-radius:5px;text-shadow:0 1px rgba(60,90,120,.18)}
+#chielo-sms-widget .message-time{margin:3px 5px 0;font-size:9px;color:#b29ba5}
+#chielo-sms-widget .message-row.sent .message-time{text-align:right}
+#chielo-sms-widget .message-photo{display:block;width:100%;max-width:230px;max-height:260px;object-fit:contain;border-radius:11px;margin-bottom:3px;border:1px solid rgba(255,255,255,.7);cursor:pointer}
+#chielo-sms-widget .photo-button{width:36px;height:36px;flex-shrink:0;border:1px solid #c99bae;border-radius:50%;background:linear-gradient(180deg,#fff,#f2dce6);color:#a95778;font-size:20px;line-height:1;cursor:pointer;box-shadow:inset 0 1px 0 #fff,0 2px 3px rgba(111,64,83,.12)}
+#chielo-sms-widget .photo-button:hover{transform:translateY(-2px);background:#f5dce7}
+#chielo-sms-widget .photo-button:disabled{opacity:.45;cursor:not-allowed}
+#chielo-sms-widget .photo-preview{display:none;padding:7px 11px;background:#fff4f7;border-top:1px solid #ead3dc;font-size:10px;color:#805269;align-items:center;justify-content:space-between;gap:8px}
+#chielo-sms-widget .photo-preview.show{display:flex}
+#chielo-sms-widget .photo-preview button{border:0;background:transparent;color:#a95778;cursor:pointer;font-weight:bold}
+#chielo-sms-widget .chat-compose{padding:11px;display:flex;gap:8px;align-items:center;background:linear-gradient(#fff9fb,#f4e2e9);border-top:1px solid #e6cdd8}
+#chielo-sms-widget .chat-compose input[type="text"]{flex:1;min-width:0;border:1px solid #dfc2cf;border-radius:20px;background:linear-gradient(#fff,#fff8fb);padding:10px 13px;outline:none;color:#715363;font-size:12px;box-shadow:inset 0 1px 3px rgba(100,60,80,.08)}
+#chielo-sms-widget .chat-compose input[type="text"]:focus{border-color:#c98ba5;box-shadow:0 0 0 3px rgba(218,161,184,.17)}
+#chielo-sms-widget .send-button{border:1px solid #8aa9c9;border-radius:18px;padding:9px 15px;background:linear-gradient(#d9ecfc,#9fc4e8 50%,#80acd7);color:#fff;font-size:11px;font-weight:bold;text-shadow:0 1px rgba(60,90,120,.25);box-shadow:inset 0 1px 0 #fff,0 2px 3px rgba(60,90,120,.15);cursor:pointer}
+#chielo-sms-widget .send-button:hover{filter:brightness(1.05);transform:translateY(-1px)}
+#chielo-sms-widget .send-button:disabled{opacity:.5;cursor:not-allowed}
+#chielo-sms-widget .sms-edit-panel{display:none;position:absolute;inset:48px 0 0;z-index:5;background:rgba(255,247,250,.97);padding:18px;overflow-y:auto}
+#chielo-sms-widget .sms-edit-panel.show{display:block}
+#chielo-sms-widget .edit-card{max-width:540px;margin:0 auto 14px;padding:15px;border:1px solid #e6cbd7;border-radius:13px;background:linear-gradient(#fff,#fff5f8);box-shadow:0 3px 10px rgba(120,70,90,.08)}
+#chielo-sms-widget .edit-card h3{margin:0 0 12px;color:#86566e;font-size:14px}
+#chielo-sms-widget .edit-card label{display:block;font-size:11px;color:#99798a;margin:10px 0 5px}
+#chielo-sms-widget .edit-card input,#chielo-sms-widget .edit-card textarea{width:100%;border:1px solid #e1c8d3;border-radius:8px;padding:9px;background:#fff;color:#715363;font:12px Arial,sans-serif}
+#chielo-sms-widget .edit-card textarea{min-height:115px;resize:vertical}
+#chielo-sms-widget .edit-contact-list{display:flex;flex-wrap:wrap;gap:6px}
+#chielo-sms-widget .edit-contact-list button{border:1px solid #dcbac9;border-radius:16px;padding:7px 10px;background:linear-gradient(#fff,#f4dfe8);color:#86566e;cursor:pointer;font-size:10px}
+#chielo-sms-widget .edit-contact-list button.selected{background:linear-gradient(#e9b8ca,#d68eaa);color:#fff}
+#chielo-sms-widget .sms-footer{padding:7px;text-align:center;font-size:9px;color:#b69aa7;background:#fff7fa;border-top:1px solid #eedce4}
+
+/* TAMBAHAN TAMPILAN: BACKGROUND GRADASI DAN EFEK TIMBUL */
+#chielo-sms-widget .sms-window{
+background:linear-gradient(145deg,#fffafd 0%,#fff3f7 55%,#f8e7ee 100%);
+border:1px solid #fff;
+box-shadow:0 5px 0 #dcb9c9,0 11px 0 #f4dce6,0 24px 55px rgba(91,49,68,.28),inset 0 2px 5px rgba(255,255,255,.95);
+}
+#chielo-sms-widget .sms-topbar{
+background:linear-gradient(180deg,#fffafd 0%,#f9e6ee 48%,#e8bfd0 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.95),0 3px 7px rgba(137,79,104,.12);
+}
+#chielo-sms-widget .sms-inbox{
+background:linear-gradient(145deg,#fffafd 0%,#fff1f6 55%,#f7e3ec 100%);
+box-shadow:inset -3px 0 7px rgba(157,103,126,.07);
+}
+#chielo-sms-widget .sms-chat{
+background:radial-gradient(ellipse at 50% 0%,#fff 0%,rgba(255,255,255,.6) 35%,transparent 75%),linear-gradient(145deg,#fffafd,#fff2f6 70%,#f9e8ef);
+}
+#chielo-sms-widget .chat-header{
+background:linear-gradient(180deg,#fff 0%,#fff3f7 48%,#f0d8e3 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.95),0 3px 7px rgba(137,79,104,.10);
+}
+#chielo-sms-widget .chat-compose{
+background:linear-gradient(180deg,#fffafd 0%,#f9eaf0 50%,#eacbd8 100%);
+box-shadow:inset 0 2px 4px rgba(255,255,255,.9),0 -3px 8px rgba(137,79,104,.08);
+}
+#chielo-sms-widget .sms-footer{
+background:linear-gradient(180deg,#fffafd,#f5e2eb 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.9);
+}
+#chielo-sms-widget .sms-edit-panel{
+background:linear-gradient(145deg,rgba(255,250,252,.98),rgba(255,235,243,.98));
+}
+#chielo-sms-widget .edit-card{
+background:linear-gradient(145deg,#fff 0%,#fff7fa 55%,#f8e5ed 100%);
+border:1px solid #e8c9d7;
+box-shadow:0 3px 0 #e3c5d2,0 6px 0 #f5e3eb,0 10px 18px rgba(120,70,90,.13),inset 0 2px 4px rgba(255,255,255,.95);
+}
+#chielo-sms-widget .chat-messages{
+background-color:#fff8fb;
+background-image:radial-gradient(ellipse at top,rgba(255,255,255,.95),transparent 75%),linear-gradient(145deg,#fffafd,#fff3f7);
+}
+#chielo-sms-widget .date-divider{
+background:linear-gradient(180deg,#fff 0%,#fff5f8 50%,#efd9e3 100%);
+border-color:#e6c8d5;
+box-shadow:inset 0 1px 2px #fff,0 2px 0 #e5cbd6,0 4px 7px rgba(120,70,90,.10);
+}
+#chielo-sms-widget .contact-item.active{
+background:linear-gradient(100deg,#f9e7ee 0%,#f2d5e1 55%,#fbeef3 100%);
+box-shadow:inset 3px 0 #c77f9c,inset 0 1px 2px rgba(255,255,255,.9),0 2px 5px rgba(130,77,100,.08);
+}
+#chielo-sms-widget .contact-item:hover{
+background:linear-gradient(100deg,#fff7fa,#f6dfe9);
+}
+#chielo-sms-widget .chrome-button{
+background:linear-gradient(180deg,#fff 0%,#fff4f8 35%,#f0d5e0 72%,#e4bdcd 100%);
+border:1px solid #d3a8ba;
+box-shadow:inset 0 2px 3px rgba(255,255,255,.98),inset 0 -1px 2px rgba(164,94,121,.10),0 3px 0 #d6b0bf,0 5px 8px rgba(111,64,83,.16);
+transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+#chielo-sms-widget .chrome-button:hover{
+background:linear-gradient(180deg,#fff 0%,#ffeef5 38%,#edc6d7 75%,#dfaabd 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.98),0 4px 0 #d6a6b9,0 7px 11px rgba(111,64,83,.18);
+transform:translateY(-2px);
+}
+#chielo-sms-widget .chrome-button:active{
+transform:translateY(2px);
+box-shadow:inset 0 2px 4px rgba(130,70,95,.15),0 1px 0 #d6a6b9;
+}
+#chielo-sms-widget .photo-button{
+background:linear-gradient(145deg,#fff 0%,#fff2f7 45%,#e9c5d4 100%);
+border:1px solid #d4a8ba;
+box-shadow:inset 0 2px 3px rgba(255,255,255,.98),0 3px 0 #d6afbf,0 5px 8px rgba(111,64,83,.16);
+transition:transform .18s ease,box-shadow .18s ease;
+}
+#chielo-sms-widget .photo-button:hover{
+background:linear-gradient(145deg,#fff 0%,#ffeaf2 45%,#e5b6ca 100%);
+transform:translateY(-2px);
+box-shadow:inset 0 2px 3px #fff,0 4px 0 #d6afbf,0 7px 10px rgba(111,64,83,.18);
+}
+#chielo-sms-widget .photo-button:active{
+transform:translateY(2px);
+box-shadow:inset 0 2px 4px rgba(130,70,95,.15),0 1px 0 #d6afbf;
+}
+#chielo-sms-widget .send-button{
+background:linear-gradient(180deg,#e7f4ff 0%,#c5e1f8 35%,#9fc4e8 70%,#78a9d6 100%);
+border:1px solid #83acd0;
+box-shadow:inset 0 2px 3px rgba(255,255,255,.98),inset 0 -1px 2px rgba(65,105,145,.12),0 3px 0 #7199bd,0 5px 8px rgba(60,90,120,.18);
+transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+#chielo-sms-widget .send-button:hover{
+filter:brightness(1.06);
+transform:translateY(-2px);
+box-shadow:inset 0 2px 3px #fff,0 4px 0 #7199bd,0 7px 11px rgba(60,90,120,.2);
+}
+#chielo-sms-widget .send-button:active{
+transform:translateY(2px);
+box-shadow:inset 0 2px 4px rgba(60,90,120,.18),0 1px 0 #7199bd;
+}
+#chielo-sms-widget .edit-contact-list button{
+background:linear-gradient(180deg,#fff 0%,#fff5f8 42%,#f0d8e3 100%);
+border:1px solid #dcbac9;
+box-shadow:inset 0 1px 2px #fff,0 2px 0 #dfc0cd,0 4px 6px rgba(120,70,90,.10);
+transition:transform .18s ease,box-shadow .18s ease;
+}
+#chielo-sms-widget .edit-contact-list button:hover{
+transform:translateY(-1px);
+box-shadow:inset 0 1px 2px #fff,0 3px 0 #dfc0cd,0 6px 8px rgba(120,70,90,.13);
+}
+#chielo-sms-widget .edit-contact-list button.selected{
+background:linear-gradient(180deg,#f5d5e1 0%,#e9b8ca 50%,#d68eaa 100%);
+color:#fff;
+border-color:#d49ab0;
+box-shadow:inset 0 2px 3px rgba(255,255,255,.6),0 2px 0 #c47e9c,0 4px 7px rgba(120,70,90,.14);
+}
+#chielo-sms-widget .photo-preview{
+background:linear-gradient(180deg,#fffafd,#f8e6ee);
+box-shadow:inset 0 2px 4px rgba(255,255,255,.9);
+}
+#chielo-sms-widget .chat-compose input[type="text"],
+#chielo-sms-widget .edit-card input,
+#chielo-sms-widget .edit-card textarea{
+background:linear-gradient(180deg,#fff 0%,#fffafd 55%,#fff3f7 100%);
+box-shadow:inset 0 2px 4px rgba(120,70,90,.07),0 1px 0 rgba(255,255,255,.9);
+}
+#chielo-sms-widget .chat-compose input[type="text"]:focus,
+#chielo-sms-widget .edit-card input:focus,
+#chielo-sms-widget .edit-card textarea:focus{
+border-color:#c98ba5;
+box-shadow:inset 0 2px 4px rgba(120,70,90,.06),0 0 0 3px rgba(218,161,184,.18);
+outline:none;
+}
+#chielo-sms-widget .message-row.received .message-bubble{
+background:linear-gradient(145deg,#fff 0%,#fff8fb 45%,#f0e1e9 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.95),0 2px 0 #e3cfd8,0 4px 7px rgba(80,50,65,.10);
+}
+#chielo-sms-widget .message-row.sent .message-bubble{
+background:linear-gradient(145deg,#d9edfc 0%,#b4d5f0 45%,#80add8 100%);
+box-shadow:inset 0 2px 3px rgba(255,255,255,.65),0 2px 0 #719fc9,0 4px 7px rgba(60,90,120,.14);
+}
+#chielo-sms-widget .phone-shell{
+filter:drop-shadow(0 5px 4px rgba(112,67,87,.16));
+}
+#chielo-sms-widget .phone-launcher:hover .phone-shell{
+filter:drop-shadow(0 8px 7px rgba(164,80,117,.25));
+}
+
+@media(max-width:600px){
+#chielo-sms-widget .sms-overlay{padding:0}
+#chielo-sms-widget .sms-window{height:100dvh;max-height:100dvh;border-radius:0}
+#chielo-sms-widget .sms-inbox{width:118px}
+#chielo-sms-widget .inbox-heading{font-size:15px;padding:12px 8px 7px}
+#chielo-sms-widget .inbox-subheading{padding:0 8px 8px;font-size:9px}
+#chielo-sms-widget .contact-item{padding:9px 6px;gap:5px}
+#chielo-sms-widget .contact-avatar{width:27px;height:27px}
+#chielo-sms-widget .contact-name{font-size:10px}
+#chielo-sms-widget .contact-last-message{font-size:9px}
+#chielo-sms-widget .contact-time{display:none}
+#chielo-sms-widget .chat-header{padding:8px}
+#chielo-sms-widget .chat-person-name{font-size:12px}
+#chielo-sms-widget .chat-tools{gap:3px}
+#chielo-sms-widget .chat-tools button{padding:5px 7px;font-size:9px}
+#chielo-sms-widget .chat-messages{padding:12px 8px}
+#chielo-sms-widget .message-row{max-width:90%}
+#chielo-sms-widget .message-bubble{font-size:11px}
+#chielo-sms-widget .chat-compose{padding:8px 6px;gap:5px}
+#chielo-sms-widget .chat-compose input[type="text"]{padding:9px;font-size:11px}
+#chielo-sms-widget .send-button{padding:9px 10px}
+#chielo-sms-widget .photo-button{width:32px;height:32px}
+}
+@media(max-width:380px){
+#chielo-sms-widget .sms-inbox{width:105px}
+#chielo-sms-widget .contact-avatar{width:23px;height:23px}
+#chielo-sms-widget .chat-tools .edit-chat-button{display:none}
+}
+</style>
+
+<button class="phone-launcher" type="button" aria-label="Open Messages">
+<span class="phone-shell">
+<img src="https://basepic.com/KQfyJyQq.png" alt="Phone">
+<span class="phone-screen-preview">
+<span class="preview-status"><span>9:41 AM</span><span>•••</span></span>
+<span class="preview-top">Messages</span>
+<span class="preview-bottom">Messages</span>
+</span>
+</span>
+</button>
+
+<div class="sms-overlay">
+<div class="sms-window">
+<div class="sms-topbar">
+<span class="sms-brand">Messages</span>
+<div style="display:flex;gap:7px;">
+<button class="chrome-button manage-button" type="button">Edit</button>
+<button class="chrome-button close-button" type="button">Done</button>
+</div>
+</div>
+
+<div class="sms-body">
+<aside class="sms-inbox">
+<div class="inbox-heading">Messages</div>
+<div class="inbox-subheading">15 conversations</div>
+<div class="contact-list"></div>
+</aside>
+
+<main class="sms-chat">
+<div class="chat-header">
+<div class="contact-avatar current-avatar">E</div>
+<div>
+<div class="chat-person-name">Emily</div>
+<div class="chat-person-status">Text Message</div>
+</div>
+<div class="chat-tools">
+<button class="chrome-button edit-chat-button" type="button">Edit</button>
+</div>
+</div>
+<div class="chat-messages"></div>
+<div class="photo-preview">
+<span class="photo-preview-name">Photo selected</span>
+<button type="button" class="remove-photo">Remove</button>
+</div>
+<form class="chat-compose">
+<input type="file" class="photo-input" accept="image/*" hidden="">
+<button class="photo-button" type="button" aria-label="Attach photo">＋</button>
+<input type="text" placeholder="Text Message" autocomplete="off">
+<button class="send-button" type="submit">Send</button>
+</form>
+</main>
+</div>
+
+<div class="sms-footer">Text Message</div>
+
+<div class="sms-edit-panel">
+<div class="edit-card">
+<h3>Edit Conversations</h3>
+<div class="edit-contact-list"></div>
+</div>
+<div class="edit-card">
+<h3>Contact Details</h3>
+<label>Contact name</label>
+<input class="edit-name" type="text">
+<label>Profile picture URL</label>
+<input class="edit-photo" type="text" placeholder="https://...">
+<label>Or upload a profile picture</label>
+<input class="edit-upload" type="file" accept="image/*">
+<button class="chrome-button save-contact" type="button" style="margin-top:12px">Save Contact</button>
+</div>
+<div class="edit-card">
+<h3>Edit Messages</h3>
+<label>Conversation messages</label>
+<div style="font-size:10px;color:#aa8b99;margin-bottom:7px">One message per line. Use IN: for received messages and OUT: for sent messages.</div>
+<textarea class="edit-messages"></textarea>
+<button class="chrome-button save-messages" type="button" style="margin-top:10px">Save Messages</button>
+</div>
+<div class="edit-card">
+<h3>Add a Contact</h3>
+<label>Name</label>
+<input class="new-name" type="text" placeholder="Contact name">
+<button class="chrome-button add-contact" type="button" style="margin-top:10px">Add Contact</button>
+<button class="chrome-button reset-demo" type="button" style="margin-top:10px">Reset Sample Messages</button>
+</div>
+<div style="text-align:center;margin:20px">
+<button class="chrome-button finish-edit" type="button">Back to Messages</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+const root=document.getElementById('chielo-sms-widget');
+if(!root||root.dataset.initialized==='yes')return;
+root.dataset.initialized='yes';
+
+const STORAGE_KEY='chielo_sms_y2k_archive_v3';
+const API_URL='https://script.google.com/macros/s/AKfycbzM6FjfUu2HYh3P3_5aqE3gJ0P9oHEzqSOXiGMBkj10iQBqi7dp2zDPC60nQVxOA_bH/exec';
+
+let isOwner=false;
+let ownerPassword='';
+let saveQueue=Promise.resolve();
+let selectedPhoto='';
+let selectedPhotoName='';
+
+const starterContacts=[
+{name:'Emily',photo:'',messages:[
+{type:'received',text:'hey!! are we still meeting later?',date:'Today',time:'9:12 AM'},
+{type:'sent',text:'yes of course. what time?',date:'Today',time:'9:18 AM'},
+{type:'received',text:'maybe around 4? i need to stop by the mall first',date:'Today',time:'9:23 AM'},
+{type:'sent',text:'that works for me',date:'Today',time:'9:26 AM'},
+{type:'received',text:'perfect, see you there!',date:'Today',time:'9:32 AM'}]},
+{name:'Jessica',photo:'',messages:[
+{type:'received',text:'call me when you can',date:'Yesterday',time:'7:42 PM'},
+{type:'sent',text:'is everything okay?',date:'Yesterday',time:'7:48 PM'},
+{type:'received',text:'yes haha i just have something to tell you',date:'Yesterday',time:'7:51 PM'}]},
+{name:'Michael',photo:'',messages:[
+{type:'sent',text:'did you finish the assignment?',date:'Yesterday',time:'8:02 PM'},
+{type:'received',text:'barely lol',date:'Yesterday',time:'8:11 PM'},
+{type:'received',text:'haha thats actually funny',date:'Yesterday',time:'8:14 PM'}]},
+{name:'Sophie',photo:'',messages:[
+{type:'received',text:'are you coming tomorrow?',date:'Monday',time:'4:21 PM'},
+{type:'sent',text:'yes!! see you there',date:'Monday',time:'4:35 PM'},
+{type:'received',text:'see you tomorrow!',date:'Monday',time:'4:38 PM'}]},
+{name:'Daniel',photo:'',messages:[
+{type:'received',text:'hey, did you get home safely?',date:'Sunday',time:'6:30 PM'},
+{type:'sent',text:'yes, just got home. thanks!',date:'Sunday',time:'6:42 PM'}]},
+{name:'Olivia',photo:'',messages:[
+{type:'sent',text:'I found the pictures from yesterday',date:'Saturday',time:'2:10 PM'},
+{type:'received',text:'send them to me please!!',date:'Saturday',time:'2:15 PM'}]},
+{name:'Alex',photo:'',messages:[
+{type:'received',text:'what movie should we watch?',date:'Friday',time:'8:05 PM'},
+{type:'sent',text:'something funny maybe',date:'Friday',time:'8:12 PM'}]},
+{name:'Madison',photo:'',messages:[
+{type:'received',text:'I saved you a seat',date:'Friday',time:'10:15 AM'},
+{type:'sent',text:'thank you!!',date:'Friday',time:'10:19 AM'}]},
+{name:'Lucas',photo:'',messages:[
+{type:'sent',text:'did you see the new photos?',date:'Thursday',time:'5:20 PM'},
+{type:'received',text:'yeah they look really good',date:'Thursday',time:'5:26 PM'}]},
+{name:'Hannah',photo:'',messages:[
+{type:'received',text:'we should go shopping this weekend',date:'Wednesday',time:'3:14 PM'},
+{type:'sent',text:'I was thinking the same thing',date:'Wednesday',time:'3:20 PM'}]},
+{name:'Ryan',photo:'',messages:[
+{type:'received',text:'hey are you busy right now?',date:'Tuesday',time:'9:05 PM'},
+{type:'sent',text:'not really, whats up?',date:'Tuesday',time:'9:09 PM'}]},
+{name:'Chloe',photo:'',messages:[
+{type:'sent',text:'I love that new song you sent me',date:'Tuesday',time:'1:15 PM'},
+{type:'received',text:'right?? its been on repeat',date:'Tuesday',time:'1:22 PM'}]},
+{name:'Ethan',photo:'',messages:[
+{type:'received',text:'dont forget about tomorrow',date:'Monday',time:'6:35 PM'},
+{type:'sent',text:'I wont forget',date:'Monday',time:'6:39 PM'}]},
+{name:'Grace',photo:'',messages:[
+{type:'received',text:'I miss hanging out with you',date:'Sunday',time:'11:02 AM'},
+{type:'sent',text:'we need to plan something soon',date:'Sunday',time:'11:10 AM'}]},
+{name:'Noah',photo:'',messages:[
+{type:'sent',text:'did you get my message?',date:'Saturday',time:'9:40 AM'},
+{type:'received',text:'yes, just saw it!',date:'Saturday',time:'9:52 AM'}]}
+];
+
+function clone(value){return JSON.parse(JSON.stringify(value));}
+function escapeHTML(value){
+return String(value||'').replace(/[&<>"']/g,function(c){
+return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+});
+}
+function initials(name){return String(name||'?').trim().charAt(0).toUpperCase();}
+function loadContacts(){
+try{
+const saved=localStorage.getItem(STORAGE_KEY);
+if(saved){
+const parsed=JSON.parse(saved);
+if(Array.isArray(parsed)&&parsed.length)return parsed;
+}
+}catch(e){}
+return clone(starterContacts);
+}
+
+let contacts=loadContacts();
+let activeIndex=0;
+let editIndex=0;
+
+function lastMessage(contact){
+const messages=contact.messages||[];
+if(!messages.length)return 'No messages';
+const last=messages[messages.length-1];
+return last.text||(last.photo?'Photo':'No messages');
+}
+function lastTime(contact){
+const messages=contact.messages||[];
+return messages.length?messages[messages.length-1].time||'':'';
+}
+function avatarHTML(contact,extraClass){
+if(contact.photo)return '<div class="'+extraClass+'"><img src="'+escapeHTML(contact.photo)+'" alt=""></div>';
+return '<div class="'+extraClass+'">'+escapeHTML(initials(contact.name))+'</div>';
+}
+
+function jsonp(params){
+return new Promise(function(resolve,reject){
+const callbackName='chieloSmsCallback_'+Date.now()+'_'+Math.floor(Math.random()*100000);
+const script=document.createElement('script');
+const query=new URLSearchParams(Object.assign({},params,{callback:callbackName}));
+let finished=false;
+const timer=setTimeout(function(){finish(new Error('Koneksi database timeout.'));},20000);
+function finish(error,data){
+if(finished)return;
+finished=true;
+clearTimeout(timer);
+try{delete window[callbackName];}catch(e){window[callbackName]=undefined;}
+if(script.parentNode)script.parentNode.removeChild(script);
+if(error)reject(error);else resolve(data);
+}
+window[callbackName]=function(data){finish(null,data);};
+script.onerror=function(){finish(new Error('Tidak dapat menghubungi database.'));};
+script.src=API_URL+(API_URL.indexOf('?')===-1?'?':'&')+query.toString();
+document.head.appendChild(script);
+});
+}
+
+function readCloudData(){
+return jsonp({action:'read'}).then(function(result){
+if(!result||result.ok!==true)throw new Error('Database tidak dapat dibaca.');
+return Array.isArray(result.data)&&result.data.length?result.data:null;
+});
+}
+
+function sendCloudData(data){
+if(!isOwner||!ownerPassword)return Promise.reject(new Error('Akses pemilik diperlukan.'));
+return fetch(API_URL,{
+method:'POST',
+mode:'no-cors',
+headers:{'Content-Type':'text/plain;charset=utf-8'},
+body:JSON.stringify({password:ownerPassword,data:data})
+}).then(function(){
+return new Promise(function(resolve){setTimeout(resolve,1200);});
+}).then(function(){return readCloudData();}).then(function(remoteData){
+if(!Array.isArray(remoteData))throw new Error('Database belum mengembalikan data.');
+try{localStorage.setItem(STORAGE_KEY,JSON.stringify(remoteData));}catch(e){}
+return remoteData;
+});
+}
+
+function save(){
+try{localStorage.setItem(STORAGE_KEY,JSON.stringify(contacts));}
+catch(e){console.warn('Local cache penuh; data tetap akan dicoba disimpan ke database online.',e);}
+
+if(!isOwner||!ownerPassword)return;
+
+const snapshot=clone(contacts);
+saveQueue=saveQueue.then(function(){return sendCloudData(snapshot);}).then(function(remoteData){
+contacts=remoteData;
+renderAll();
+}).catch(function(error){
+console.error('SMS cloud save failed:',error);
+alert('Penyimpanan online belum berhasil. Periksa koneksi internet dan coba simpan lagi. Pastikan Google Apps Script masih aktif.');
+});
+}
+
+function loadCloudForVisitors(){
+readCloudData().then(function(remoteData){
+if(Array.isArray(remoteData)){
+contacts=remoteData;
+try{localStorage.setItem(STORAGE_KEY,JSON.stringify(contacts));}catch(e){}
+renderAll();
+}
+}).catch(function(error){console.warn('SMS cloud read:',error);});
+}
+
+function updatePermissions(){
+const input=root.querySelector('.chat-compose input[type="text"]');
+const button=root.querySelector('.send-button');
+const photoButton=root.querySelector('.photo-button');
+if(input){input.disabled=!isOwner;input.placeholder=isOwner?'Text Message':'Owner mode required';}
+if(button){button.disabled=!isOwner;button.title=isOwner?'Send message':'Only the owner can send messages';}
+if(photoButton){photoButton.disabled=!isOwner;photoButton.title=isOwner?'Attach photo':'Only the owner can send photos';}
+}
+
+function renderContacts(){
+const list=root.querySelector('.contact-list');
+list.innerHTML='';
+contacts.forEach(function(contact,index){
+const button=document.createElement('button');
+button.type='button';
+button.className='contact-item'+(index===activeIndex?' active':'');
+button.innerHTML=avatarHTML(contact,'contact-avatar')+
+'<span class="contact-details"><span class="contact-name">'+escapeHTML(contact.name)+'</span>'+
+'<span class="contact-last-message">'+escapeHTML(lastMessage(contact))+'</span></span>'+
+'<span class="contact-time">'+escapeHTML(lastTime(contact))+'</span>';
+button.addEventListener('click',function(){
+activeIndex=index;
+clearSelectedPhoto();
+renderAll();
+});
+list.appendChild(button);
+});
+root.querySelector('.inbox-subheading').textContent=contacts.length+' conversations';
+}
+
+function renderChat(){
+const contact=contacts[activeIndex];
+if(!contact)return;
+const headerAvatar=root.querySelector('.current-avatar');
+headerAvatar.innerHTML=contact.photo?'<img src="'+escapeHTML(contact.photo)+'" alt="">':escapeHTML(initials(contact.name));
+root.querySelector('.chat-person-name').textContent=contact.name;
+const area=root.querySelector('.chat-messages');
+area.innerHTML='';
+let currentDate='';
+(contact.messages||[]).forEach(function(message){
+if(message.date!==currentDate){
+currentDate=message.date||'Today';
+const divider=document.createElement('div');
+divider.className='date-divider';
+divider.textContent=currentDate;
+area.appendChild(divider);
+}
+const row=document.createElement('div');
+row.className='message-row '+(message.type==='sent'?'sent':'received');
+const bubble=document.createElement('div');
+bubble.className='message-bubble';
+if(message.photo){
+const photo=document.createElement('img');
+photo.className='message-photo';
+photo.src=message.photo;
+photo.alt='Shared photo';
+photo.addEventListener('click',function(){
+const viewer=window.open();
+if(viewer){
+const image=viewer.document.createElement('img');
+image.src=message.photo;
+image.style.cssText='max-width:100%;height:auto;display:block;margin:auto';
+viewer.document.body.style.cssText='margin:0;background:#222;display:flex;align-items:center;justify-content:center;min-height:100vh';
+viewer.document.body.appendChild(image);
+}
+});
+bubble.appendChild(photo);
+}
+if(message.text){
+const text=document.createElement('div');
+text.textContent=message.text;
+bubble.appendChild(text);
+}
+const time=document.createElement('div');
+time.className='message-time';
+time.textContent=message.time||'';
+row.appendChild(bubble);
+row.appendChild(time);
+area.appendChild(row);
+});
+area.scrollTop=area.scrollHeight;
+}
+
+function renderPreview(){
+const preview=root.querySelector('.phone-screen-preview');
+preview.innerHTML='<div class="preview-status"><span>9:41 AM</span><span>&#8226;&#8226;&#8226;</span></div><div class="preview-top">Messages</div>';
+contacts.slice(0,4).forEach(function(contact){
+const item=document.createElement('div');
+item.className='preview-contact';
+const avatar=document.createElement('span');
+avatar.className='preview-avatar';
+if(contact.photo)avatar.innerHTML='<img src="'+escapeHTML(contact.photo)+'" alt="">';
+else avatar.textContent=initials(contact.name);
+const info=document.createElement('span');
+info.className='preview-contact-info';
+const name=document.createElement('span');
+name.className='preview-contact-name';
+name.textContent=contact.name;
+const message=document.createElement('span');
+message.className='preview-contact-message';
+message.textContent=lastMessage(contact);
+const time=document.createElement('span');
+time.className='preview-time';
+time.textContent=lastTime(contact);
+info.appendChild(name);
+info.appendChild(message);
+item.appendChild(avatar);
+item.appendChild(info);
+item.appendChild(time);
+preview.appendChild(item);
+});
+const bottom=document.createElement('div');
+bottom.className='preview-bottom';
+bottom.textContent='Messages';
+preview.appendChild(bottom);
+}
+
+function renderAll(){
+if(activeIndex>=contacts.length)activeIndex=Math.max(0,contacts.length-1);
+renderContacts();
+renderChat();
+renderPreview();
+}
+
+function openMessages(){
+root.querySelector('.sms-overlay').classList.add('open');
+document.body.style.overflow='hidden';
+renderAll();
+updatePermissions();
+}
+function closeMessages(){
+root.querySelector('.sms-overlay').classList.remove('open');
+document.body.style.overflow='';
+root.querySelector('.sms-edit-panel').classList.remove('show');
+isOwner=false;
+ownerPassword='';
+clearSelectedPhoto();
+updatePermissions();
+}
+
+function showEditor(){
+if(isOwner){
+editIndex=activeIndex;
+root.querySelector('.sms-edit-panel').classList.add('show');
+renderEditor();
+return;
+}
+const password=prompt('Enter owner password to edit Messages:');
+if(!password)return;
+jsonp({action:'auth',password:password}).then(function(result){
+if(!result||result.ok!==true){alert('Password pemilik salah.');return;}
+isOwner=true;
+ownerPassword=password;
+updatePermissions();
+return readCloudData().then(function(remoteData){
+if(Array.isArray(remoteData)){
+contacts=remoteData;
+try{localStorage.setItem(STORAGE_KEY,JSON.stringify(contacts));}catch(e){}
+}else{
+save();
+}
+editIndex=activeIndex;
+root.querySelector('.sms-edit-panel').classList.add('show');
+renderAll();
+renderEditor();
+updatePermissions();
+});
+}).catch(function(error){alert('Tidak bisa mengakses database: '+error.message);});
+}
+function hideEditor(){root.querySelector('.sms-edit-panel').classList.remove('show');}
+
+function renderEditor(){
+const selector=root.querySelector('.edit-contact-list');
+selector.innerHTML='';
+contacts.forEach(function(contact,index){
+const button=document.createElement('button');
+button.type='button';
+button.textContent=contact.name;
+if(index===editIndex)button.classList.add('selected');
+button.addEventListener('click',function(){editIndex=index;renderEditor();});
+selector.appendChild(button);
+});
+const contact=contacts[editIndex];
+if(!contact)return;
+root.querySelector('.edit-name').value=contact.name||'';
+root.querySelector('.edit-photo').value=contact.photo&&!contact.photo.startsWith('data:')?contact.photo:'';
+
+/* Baris tetap satu banding satu dengan pesan asli, termasuk pesan foto. */
+root.querySelector('.edit-messages').value=(contact.messages||[]).map(function(message){
+return (message.type==='sent'?'OUT: ':'IN: ')+(message.text||'')+' | '+(message.date||'Today')+' | '+(message.time||'9:00 AM');
+}).join('\n');
+}
+
+function currentTime(){
+return new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',hour12:true});
+}
+function currentDate(){return 'Today';}
+
+function sendMessage(text){
+if(!isOwner){alert('Hanya pemilik blog yang dapat mengirim atau mengubah pesan.');return;}
+const clean=text.trim();
+if(!clean||!contacts[activeIndex])return;
+contacts[activeIndex].messages.push({type:'sent',text:clean,date:currentDate(),time:currentTime()});
+save();
+renderAll();
+}
+
+/*
+ * KOMPRESI FOTO ADAPTIF
+ * Tidak ada batas 40.000 karakter seperti versi sebelumnya.
+ * Foto besar akan dikecilkan bertahap sampai ukuran yang lebih ramah
+ * untuk penyimpanan browser dan pengiriman ke Apps Script.
+ */
+function compressPhoto(file,kind){
+return new Promise(function(resolve,reject){
+if(!file||!file.type||!file.type.startsWith('image/')){
+reject(new Error('Pilih file gambar yang valid.'));
+return;
+}
+const reader=new FileReader();
+reader.onerror=function(){reject(new Error('Tidak bisa membaca foto ini.'));};
+reader.onload=function(event){
+const image=new Image();
+image.onerror=function(){reject(new Error('Tidak bisa membuka foto ini. Coba simpan ulang foto dalam format JPG atau PNG.'));};
+image.onload=function(){
+try{
+const profile=kind==='profile';
+let maxDimension=profile?900:1200;
+let quality=.82;
+let result='';
+let attempt=0;
+
+function makeImage(){
+const scale=Math.min(1,maxDimension/Math.max(image.width,image.height));
+const width=Math.max(1,Math.round(image.width*scale));
+const height=Math.max(1,Math.round(image.height*scale));
+const canvas=document.createElement('canvas');
+canvas.width=width;
+canvas.height=height;
+const context=canvas.getContext('2d',{alpha:false});
+if(!context){reject(new Error('Browser tidak mendukung pemrosesan foto.'));return;}
+context.fillStyle='#ffffff';
+context.fillRect(0,0,width,height);
+context.drawImage(image,0,0,width,height);
+result=canvas.toDataURL('image/jpeg',quality);
+
+/* Ukuran sasaran dibuat lebih longgar agar tidak ditolak oleh batas kecil versi lama. */
+const target=profile?260000:420000;
+if(result.length>target&&attempt<8){
+attempt++;
+if(quality>.55)quality-=.07;
+else maxDimension=Math.max(320,Math.round(maxDimension*.82));
+makeImage();
+return;
+}
+resolve(result);
+}
+makeImage();
+}catch(error){reject(new Error('Foto gagal diproses. Coba gunakan foto lain.'));}
+};
+image.src=event.target.result;
+};
+reader.readAsDataURL(file);
+});
+}
+
+function clearSelectedPhoto(){
+selectedPhoto='';
+selectedPhotoName='';
+const input=root.querySelector('.photo-input');
+if(input)input.value='';
+const preview=root.querySelector('.photo-preview');
+if(preview)preview.classList.remove('show');
+root.querySelector('.photo-preview-name').textContent='Photo selected';
+}
+
+function sendPhotoMessage(photo,text){
+if(!isOwner||!contacts[activeIndex])return;
+contacts[activeIndex].messages.push({
+type:'sent',
+text:text||'',
+photo:photo,
+date:currentDate(),
+time:currentTime()
+});
+save();
+renderAll();
+}
+
+/* OPEN / CLOSE */
+root.querySelector('.phone-launcher').addEventListener('click',openMessages);
+root.querySelector('.close-button').addEventListener('click',closeMessages);
+root.querySelector('.manage-button').addEventListener('click',showEditor);
+root.querySelector('.edit-chat-button').addEventListener('click',showEditor);
+root.querySelector('.finish-edit').addEventListener('click',hideEditor);
+root.querySelector('.sms-overlay').addEventListener('click',function(event){
+if(event.target===this)closeMessages();
+});
+
+/* SEND TEXT / PHOTO */
+root.querySelector('.chat-compose').addEventListener('submit',function(event){
+event.preventDefault();
+if(!isOwner)return;
+const input=root.querySelector('.chat-compose input[type="text"]');
+const text=input.value.trim();
+if(selectedPhoto){
+sendPhotoMessage(selectedPhoto,text);
+clearSelectedPhoto();
+}else if(text){
+sendMessage(text);
+}
+input.value='';
+input.focus();
+});
+
+/* SELECT PHOTO MESSAGE */
+const photoInput=root.querySelector('.photo-input');
+const photoButton=root.querySelector('.photo-button');
+const photoPreview=root.querySelector('.photo-preview');
+const photoPreviewName=root.querySelector('.photo-preview-name');
+
+photoButton.addEventListener('click',function(){
+if(!isOwner){alert('Only the blog owner can send photos.');return;}
+photoInput.click();
+});
+
+photoInput.addEventListener('change',async function(){
+const file=this.files&&this.files[0];
+if(!file)return;
+try{
+photoButton.disabled=true;
+photoPreviewName.textContent='Preparing photo...';
+photoPreview.classList.add('show');
+selectedPhoto=await compressPhoto(file,'message');
+selectedPhotoName=file.name;
+photoPreviewName.textContent='Photo ready: '+file.name;
+photoButton.disabled=false;
+}catch(error){
+alert(error.message);
+clearSelectedPhoto();
+photoButton.disabled=false;
+}
+});
+
+root.querySelector('.remove-photo').addEventListener('click',clearSelectedPhoto);
+
+/* SAVE CONTACT DETAILS */
+root.querySelector('.save-contact').addEventListener('click',function(){
+if(!isOwner)return;
+const contact=contacts[editIndex];
+if(!contact)return;
+const name=root.querySelector('.edit-name').value.trim();
+const photo=root.querySelector('.edit-photo').value.trim();
+if(name)contact.name=name;
+if(photo)contact.photo=photo;
+save();
+renderAll();
+renderEditor();
+});
+
+/* UPLOAD CONTACT PROFILE PICTURE
+   Diproses terpisah dari foto pesan agar tidak mengubah selectedPhoto,
+   activeIndex, atau status pengiriman pesan. */
+root.querySelector('.edit-upload').addEventListener('change',async function(event){
+if(!isOwner)return;
+const file=event.target.files&&event.target.files[0];
+if(!file)return;
+const uploadInput=this;
+try{
+uploadInput.disabled=true;
+const compressed=await compressPhoto(file,'profile');
+if(!contacts[editIndex])throw new Error('Kontak tidak ditemukan.');
+contacts[editIndex].photo=compressed;
+root.querySelector('.edit-photo').value='';
+save();
+renderAll();
+renderEditor();
+}catch(error){
+alert('Foto profil gagal disimpan: '+error.message);
+}finally{
+uploadInput.disabled=false;
+uploadInput.value='';
+}
+});
+
+/* SAVE MESSAGES
+   Perbaikan: tidak lagi mengumpulkan semua foto lalu menambahkannya
+   di bagian paling akhir. Setiap baris diedit berdasarkan posisi
+   pesan aslinya, sehingga foto tidak terduplikasi saat disimpan. */
+root.querySelector('.save-messages').addEventListener('click',function(){
+if(!isOwner)return;
+const contact=contacts[editIndex];
+if(!contact)return;
+
+const oldMessages=contact.messages||[];
+const lines=root.querySelector('.edit-messages').value.split('\n');
+const messages=[];
+
+lines.forEach(function(line,index){
+const trimmed=line.trim();
+if(!trimmed)return;
+
+const type=/^OUT:/i.test(trimmed)?'sent':'received';
+const content=trimmed.replace(/^(OUT:|IN:)\s*/i,'');
+const parts=content.split('|');
+const oldMessage=oldMessages[index]||{};
+
+const updated={
+type:type,
+text:(parts[0]||'').trim(),
+date:(parts[1]||oldMessage.date||'Today').trim(),
+time:(parts[2]||oldMessage.time||'9:00 AM').trim()
+};
+
+/* Pertahankan foto pada baris pesan aslinya, bukan menambahkannya di akhir. */
+if(oldMessage.photo)updated.photo=oldMessage.photo;
+
+messages.push(updated);
+});
+
+contact.messages=messages;
+save();
+renderAll();
+renderEditor();
+});
+
+/* ADD CONTACT */
+root.querySelector('.add-contact').addEventListener('click',function(){
+if(!isOwner)return;
+const input=root.querySelector('.new-name');
+const name=input.value.trim();
+if(!name){input.focus();return;}
+contacts.push({name:name,photo:'',messages:[]});
+activeIndex=contacts.length-1;
+editIndex=activeIndex;
+input.value='';
+save();
+renderAll();
+renderEditor();
+});
+
+/* RESET SAMPLE */
+root.querySelector('.reset-demo').addEventListener('click',function(){
+if(!isOwner)return;
+if(!confirm('Reset all conversations to the original sample messages?'))return;
+contacts=clone(starterContacts);
+activeIndex=0;
+editIndex=0;
+save();
+renderAll();
+renderEditor();
+});
+
+renderAll();
+updatePermissions();
+loadCloudForVisitors();
+})();
+</script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

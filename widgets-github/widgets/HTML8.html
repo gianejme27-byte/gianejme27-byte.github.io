@@ -1,0 +1,1141 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML8</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chielopptite-booth">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Mountains+of+Christmas:wght@400;700&family=Playfair+Display:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&family=Special+Elite&family=DM+Mono&family=Dancing+Script:wght@400;600;700&family=Pacifico&family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500;700&family=Caveat:wght@400;600;700&family=Libre+Baskerville:wght@400;700&family=Abril+Fatface&family=Quicksand:wght@400;500;700&display=swap');
+
+#chielopptite-booth {
+  --cream:#FFF3CF;
+  --paper:#FFFAE9;
+  --brown:#806B58;
+  --brown-light:#A78C75;
+  --moss:#C9DCC0;
+  --moss-dark:#AFC9A4;
+  --moss-light:#E8F0DF;
+  --border:#E9DDBA;
+  --pink:#F4C7D5;
+  --blush:#FBE2E8;
+  --butter:#FFF0B8;
+  --blue:#C9DDF2;
+  width:100%;
+  max-width:430px;
+  margin:12px auto;
+  color:var(--brown);
+  font-family:'Cormorant Garamond',Georgia,serif;
+}
+
+#chielopptite-booth * { box-sizing:border-box; }
+
+#chielopptite-booth .cp-card {
+  background:linear-gradient(145deg,#fff9e8 0%,#fff0c9 48%,#f9e8c1 100%);
+  border:1px solid #e9d5a9;
+  border-radius:14px;
+  padding:13px;
+  box-shadow:
+    0 3px 0 #dfcda8,
+    0 7px 0 #f4e5c4,
+    0 12px 22px rgba(76,57,39,.18),
+    inset 0 2px 4px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-heading {
+  text-align:center;
+  padding:3px 4px 12px;
+}
+
+/* LOGO: KEEP ORIGINAL APPEARANCE */
+#chielopptite-booth .cp-brand {
+  font-family:'Henny Penny',cursive;
+  font-size:25px;
+  line-height:1.2;
+  letter-spacing:.5px;
+  color:#D88EA8;
+  margin:0;
+}
+
+#chielopptite-booth .cp-camera {
+  width:100%;
+  aspect-ratio:4/3;
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#fff8df,#f0dfb4);
+  border-radius:9px;
+  border:1px solid #e4d2a9;
+  box-shadow:
+    0 3px 0 #d9c69d,
+    0 6px 12px rgba(80,61,38,.16),
+    inset 0 2px 5px rgba(255,255,255,.9);
+}
+
+#chielopptite-booth video {
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  transform:scaleX(-1);
+}
+
+#chielopptite-booth .cp-placeholder {
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+  color:#9A826D;
+  font-family:'Mountains of Christmas',cursive;
+  font-size:12px;
+  line-height:1.5;
+  background:linear-gradient(145deg,#fffdf0 0%,#fff5d8 55%,#f7eacb 100%);
+}
+
+#chielopptite-booth .cp-countdown {
+  position:absolute;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:rgba(35,32,25,.35);
+  color:#fff8e9;
+  font-family:'Mountains of Christmas',cursive;
+  font-size:48px;
+  z-index:3;
+  text-shadow:0 3px 9px rgba(0,0,0,.35);
+}
+
+#chielopptite-booth .cp-countdown.show { display:flex; }
+
+#chielopptite-booth .cp-controls,
+#chielopptite-booth .cp-result-buttons {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+  margin-top:11px;
+}
+
+#chielopptite-booth button {
+  border:1px solid #e3aabd;
+  background:linear-gradient(180deg,#ffe0e9 0%,#f4c7d5 52%,#eeb5c8 100%);
+  color:#795F58;
+  border-radius:7px;
+  padding:8px 7px;
+  font-family:'Mountains of Christmas',cursive;
+  font-size:11px;
+  cursor:pointer;
+  box-shadow:
+    0 3px 0 #d99bad,
+    0 5px 8px rgba(105,72,68,.16),
+    inset 0 1px 2px rgba(255,255,255,.95);
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+
+#chielopptite-booth button:hover {
+  background:linear-gradient(180deg,#ffe9ef 0%,#f7cbd9 55%,#eeb4c7 100%);
+  transform:translateY(-2px);
+  box-shadow:
+    0 5px 0 #d99bad,
+    0 8px 12px rgba(105,72,68,.18),
+    inset 0 1px 2px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth button:active {
+  transform:translateY(2px);
+  box-shadow:
+    0 1px 0 #d99bad,
+    inset 0 2px 4px rgba(105,72,68,.13);
+}
+
+#chielopptite-booth button:disabled {
+  opacity:.45;
+  cursor:not-allowed;
+  transform:none;
+  box-shadow:0 2px 0 #d9c7b9;
+}
+
+#chielopptite-booth .cp-open {
+  background:linear-gradient(180deg,#ffe5ed,#f4c7d5 55%,#eeb5c8);
+  border-color:#E8AFC2;
+}
+
+#chielopptite-booth .cp-close {
+  background:linear-gradient(180deg,#e9f3ff,#c9ddf2 55%,#b3cde8);
+  border-color:#B2CDE8;
+  color:#5E7184;
+  box-shadow:
+    0 3px 0 #9db8d4,
+    0 5px 8px rgba(74,99,126,.15),
+    inset 0 1px 2px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-close:hover {
+  background:linear-gradient(180deg,#f1f7ff,#d5e6f8 55%,#b8d2eb);
+}
+
+#chielopptite-booth .cp-primary {
+  width:100%;
+  margin-top:11px;
+  padding:10px;
+  background:linear-gradient(180deg,#e8f3df 0%,#c9dcc0 55%,#b3cda7 100%);
+  border-color:#AFC9A4;
+  color:#5F7358;
+  font-size:12px;
+  box-shadow:
+    0 4px 0 #9eb993,
+    0 7px 12px rgba(70,94,61,.16),
+    inset 0 1px 3px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-primary:hover {
+  background:linear-gradient(180deg,#f1f8eb,#d5e8ca 55%,#b8d2ad);
+}
+
+#chielopptite-booth .cp-save {
+  background:linear-gradient(180deg,#e8f3df,#c9dcc0 55%,#b3cda7);
+  border-color:#AFC9A4;
+  color:#5F7358;
+  box-shadow:
+    0 3px 0 #9eb993,
+    0 5px 8px rgba(70,94,61,.15),
+    inset 0 1px 2px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-save:hover {
+  background:linear-gradient(180deg,#f1f8eb,#d5e8ca 55%,#b8d2ad);
+}
+
+#chielopptite-booth .cp-again {
+  background:linear-gradient(180deg,#e9f3ff,#c9ddf2 55%,#b3cde8);
+  color:#5E7184;
+  border-color:#B2CDE8;
+  box-shadow:
+    0 3px 0 #9db8d4,
+    0 5px 8px rgba(74,99,126,.15),
+    inset 0 1px 2px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-again:hover {
+  background:linear-gradient(180deg,#f1f7ff,#d5e6f8 55%,#b8d2eb);
+}
+
+#chielopptite-booth .cp-field { margin-top:10px; }
+
+#chielopptite-booth label {
+  display:block;
+  font-family:'Mountains of Christmas',cursive;
+  font-size:11px;
+  letter-spacing:.4px;
+  margin-bottom:4px;
+  color:#A77E8C;
+}
+
+#chielopptite-booth select,
+#chielopptite-booth input:not([type="range"]):not([type="color"]):not([type="file"]) {
+  width:100%;
+  min-width:0;
+  border:1px solid #e5d6b8;
+  background:linear-gradient(180deg,#fffef8 0%,#fff9e8 55%,#f7edda 100%);
+  color:#806B58;
+  padding:8px;
+  border-radius:6px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:11px;
+  outline:none;
+  box-shadow:
+    inset 0 2px 4px rgba(116,91,61,.09),
+    0 2px 0 rgba(221,204,170,.8),
+    0 4px 7px rgba(90,72,49,.07);
+}
+
+#chielopptite-booth select:focus,
+#chielopptite-booth input:not([type="range"]):not([type="color"]):not([type="file"]):focus {
+  border-color:#d9a8b8;
+  box-shadow:
+    inset 0 2px 4px rgba(116,91,61,.08),
+    0 0 0 2px rgba(244,199,213,.35),
+    0 3px 6px rgba(90,72,49,.08);
+}
+
+#chielopptite-booth input[type="range"] {
+  width:100%;
+  padding:0;
+  height:19px;
+  border:0;
+  background:transparent;
+  accent-color:#DFA8BB;
+  cursor:pointer;
+}
+
+#chielopptite-booth input[type="color"] {
+  width:100%;
+  height:30px;
+  padding:2px;
+  border:1px solid #e5d6b8;
+  background:linear-gradient(180deg,#fffef8,#f7edda);
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:
+    0 2px 0 #dfd0b3,
+    0 4px 7px rgba(90,72,49,.1),
+    inset 0 1px 2px #fff;
+}
+
+#chielopptite-booth input[type="file"] {
+  display:block;
+  width:100%;
+  min-width:0;
+  font-family:Georgia,serif;
+  font-size:8px;
+  color:#625747;
+}
+
+#chielopptite-booth .cp-range-value {
+  float:right;
+  color:#9A8673;
+  font-family:Georgia,serif;
+  font-size:9px;
+}
+
+#chielopptite-booth .cp-status {
+  text-align:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:10px;
+  line-height:1.5;
+  color:#9A8673;
+  min-height:18px;
+  margin:9px 0 2px;
+}
+
+#chielopptite-booth .cp-result {
+  display:none;
+  margin-top:15px;
+  padding:12px 9px 9px;
+  border:1px solid #ead9bd;
+  border-radius:10px;
+  background:linear-gradient(145deg,#fff9e9 0%,#fff0d0 55%,#f7e8c8 100%);
+  box-shadow:
+    0 3px 0 #dfcda8,
+    0 7px 12px rgba(76,57,39,.12),
+    inset 0 1px 3px rgba(255,255,255,.95);
+  text-align:center;
+}
+
+#chielopptite-booth .cp-editor {
+  background:linear-gradient(145deg,#fffdf1 0%,#fff6df 55%,#f8ebd0 100%);
+  border:1px solid #e9d9b9;
+  border-radius:9px;
+  padding:9px;
+  margin-bottom:12px;
+  text-align:left;
+  box-shadow:
+    0 3px 0 #e0d0b1,
+    0 5px 9px rgba(76,57,39,.1),
+    inset 0 1px 3px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-editor-heading {
+  text-align:center;
+  font-family:'Henny Penny',cursive;
+  font-size:13px;
+  margin:0 0 8px;
+  color:#D88EA8;
+  text-shadow:0 1px 0 #fff,0 2px 3px rgba(125,79,83,.16);
+}
+
+#chielopptite-booth .cp-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:5px 7px;
+}
+
+#chielopptite-booth .cp-grid .cp-field {
+  margin-top:3px;
+  min-width:0;
+}
+
+#chielopptite-booth .cp-grid label {
+  font-size:10px;
+  line-height:1.2;
+  min-height:17px;
+  margin-bottom:3px;
+}
+
+#chielopptite-booth .cp-grid select {
+  padding:6px 4px;
+  font-size:9px;
+  height:30px;
+}
+
+#chielopptite-booth .cp-grid input[type="color"] { height:30px; }
+
+#chielopptite-booth .cp-grid input[type="file"] {
+  font-size:8px;
+  height:30px;
+}
+
+#chielopptite-booth .cp-output {
+  display:block;
+  width:100%;
+  max-width:260px;
+  height:auto;
+  margin:0 auto;
+  border:5px solid #fffdf3;
+  border-radius:4px;
+  box-shadow:
+    0 3px 0 #dfd3b8,
+    0 7px 15px rgba(50,40,30,.2),
+    inset 0 1px 2px rgba(255,255,255,.95);
+}
+
+#chielopptite-booth .cp-result-buttons button { min-height:38px; }
+
+#chielopptite-booth .cp-hidden { display:none!important; }
+
+@media(max-width:360px) {
+  #chielopptite-booth .cp-card { padding:9px; }
+  #chielopptite-booth .cp-grid { gap:5px; }
+  #chielopptite-booth .cp-grid select {
+    font-size:9px;
+    padding:5px 2px;
+  }
+  #chielopptite-booth .cp-grid label { font-size:10px; }
+}
+</style>
+
+<div class="cp-card">
+  <div class="cp-heading">
+    <p class="cp-brand">chielopptite</p>
+  </div>
+
+  <div class="cp-camera">
+    <video class="cp-video" autoplay="" muted="" playsinline=""></video>
+    <div class="cp-placeholder">
+      Open camera to start
+    </div>
+    <div class="cp-countdown"></div>
+  </div>
+
+  <div class="cp-controls">
+    <button type="button" class="cp-open">Open camera</button>
+    <button type="button" class="cp-close" disabled="">Close camera</button>
+  </div>
+
+  <div class="cp-field">
+    <label>NUMBER OF PHOTOS</label>
+    <select class="cp-quantity">
+      <option value="1">1 photo
+      </option><option value="2">2 photos
+      </option><option value="3" selected="">3 photos
+      </option><option value="4">4 photos
+      </option><option value="5">5 photos
+      </option><option value="6">6 photos
+    </option></select>
+  </div>
+
+  <div class="cp-field">
+    <label>COUNTDOWN</label>
+    <select class="cp-timer">
+      <option value="0">No countdown
+      </option><option value="3" selected="">3 seconds
+      </option><option value="5">5 seconds
+      </option><option value="10">10 seconds
+    </option></select>
+  </div>
+
+  <button type="button" class="cp-primary cp-take" disabled="">
+    Take photos
+  </button>
+
+  <div class="cp-status" aria-live="polite">
+    Open the camera to begin.
+  </div>
+
+  <div class="cp-result">
+    <div class="cp-editor">
+      <p class="cp-editor-heading">Photo editing studio</p>
+
+      <div class="cp-grid">
+        <div class="cp-field">
+          <label>STRIP BG</label>
+          <select class="cp-background">
+            <option value="cream">Cream
+            </option><option value="photo1">Photo 1
+            </option><option value="photo2">Photo 2
+            </option><option value="photo3">Photo 3
+            </option><option value="photo4">Photo 4
+            </option><option value="barcelona">Barcelona
+          </option></select>
+        </div>
+
+        <div class="cp-field">
+          <label>CUSTOM COLOR</label>
+          <input type="color" class="cp-custom-bg" value="#FFF3CF">
+        </div>
+
+        <div class="cp-field">
+          <label>OWN BG IMAGE</label>
+          <input type="file" class="cp-own-bg" accept="image/*">
+        </div>
+
+        <div class="cp-field">
+          <label>PHOTO FILTER</label>
+          <select class="cp-filter">
+            <option value="original">Original
+            </option><option value="warm">Warm glow
+            </option><option value="vintage">Vintage film
+            </option><option value="soft">Soft pastel
+            </option><option value="bw">Black &amp; white
+          </option></select>
+        </div>
+
+        <div class="cp-field">
+          <label>STICKER</label>
+          <select class="cp-sticker">
+            <option value="none">No sticker
+            </option><option value="heart">Little hearts
+            </option><option value="crown">Tiny crown
+            </option><option value="sparkle">Sparkles
+            </option><option value="flower">Little flowers
+            </option><option value="mix">Everything
+          </option></select>
+        </div>
+
+        <div class="cp-field">
+          <label>FONT STYLE</label>
+          <select class="cp-font">
+            <option value="henny">Henny Penny
+            </option><option value="mountains">Mountains of Christmas
+            </option><option value="sunshiney">Sunshiney
+            </option><option value="dancing">Dancing Script
+            </option><option value="pacifico">Pacifico
+            </option><option value="playfair">Playfair Display
+            </option><option value="cormorant">Cormorant Garamond
+            </option><option value="lora">Lora
+            </option><option value="caveat">Caveat
+            </option><option value="quicksand">Quicksand
+            </option><option value="dmsans">DM Sans
+            </option><option value="libre">Libre Baskerville
+            </option><option value="abril">Abril Fatface
+            </option><option value="typewriter">Special Elite
+            </option><option value="courier">DM Mono
+            </option><option value="georgia">Georgia
+          </option></select>
+        </div>
+
+        <div class="cp-field">
+          <label>LOGO COLOR</label>
+          <input type="color" class="cp-logo-color" value="#D88EA8">
+        </div>
+
+        <div class="cp-field">
+          <label>LOGO SIZE <span class="cp-range-value"><span class="cp-logo-size-value">36</span>px</span></label>
+          <input type="range" class="cp-logo-size" min="24" max="64" value="36">
+        </div>
+
+        <div class="cp-field">
+          <label>SUBTITLE COLOR</label>
+          <input type="color" class="cp-subtitle-color" value="#A78C75">
+        </div>
+      </div>
+    </div>
+
+    <img class="cp-output" alt="Your finished photo strip">
+
+    <div class="cp-result-buttons">
+      <button type="button" class="cp-save">Save photo</button>
+      <button type="button" class="cp-again">Take again</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const root = document.getElementById('chielopptite-booth');
+  if (!root || root.dataset.ready === 'yes') return;
+  root.dataset.ready = 'yes';
+
+  const $ = s => root.querySelector(s);
+
+  const video = $('.cp-video');
+  const placeholder = $('.cp-placeholder');
+  const countdownBox = $('.cp-countdown');
+  const openButton = $('.cp-open');
+  const closeButton = $('.cp-close');
+  const takeButton = $('.cp-take');
+  const quantity = $('.cp-quantity');
+  const timer = $('.cp-timer');
+  const background = $('.cp-background');
+  const customBg = $('.cp-custom-bg');
+  const ownBg = $('.cp-own-bg');
+  const filter = $('.cp-filter');
+  const sticker = $('.cp-sticker');
+  const font = $('.cp-font');
+  const logoColor = $('.cp-logo-color');
+  const logoSize = $('.cp-logo-size');
+  const logoSizeValue = $('.cp-logo-size-value');
+  const subtitleColor = $('.cp-subtitle-color');
+  const status = $('.cp-status');
+  const result = $('.cp-result');
+  const output = $('.cp-output');
+
+  let stream = null;
+  let photos = [];
+  let busy = false;
+  let renderVersion = 0;
+  let uploadedBackground = null;
+
+  const backgroundURLs = {
+    photo1:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhK56WN_5tiWeqZblhicqPX0NODfXRRGT2oreyyQQPPVwREMoqyyHhjDjDnlXgQqVXpkItkf46ATVAbJPetd3cYYYFmV-NiUdUAtBTQsCGgvwYklSvaFgE7wP5vjnqaKs2AaU7WEmy2iCuJjPZZ1mQd69qsI3SGgepyw8NSeWOIB9BxRwgsfPL00HCK4yY-/s1600/IMG_0431.jpeg',
+    photo2:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIp_72GPLOVrASwbK0zDFZGeL1vCzYf-8dd-ShPXJDFf5ezraQ8lUpTm9ZwJuEL_5iI1f-G-oDvqn-sxYzZtfOJAZYgSZJsGI68vBDYgLJCVKvX2-Vd-59jTv4Y_ZfA2i-0lAV9uB5qlJBcFmF2wLzLSRVKOlqxxERFSYGWyN5vAdrYkxLnAFOGSPbQIvY/s1600/IMG_0434.jpeg',
+    photo3:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi64yiL2HgN7R5AxM6i9Gkv1Vid1SXxDVKqbNzxFkun-rClUSumFOGK6VS6yaoaVy-8R2yyJKxBjBN_nCdNNT1LsRffMVyITfKx9eBEW63iHkakeXcmT1lIiIVhADAZd8gC3lkzVx4FEg8B4MgYJPLOsgRXvl-olxZREzm4ILrBG3xJSqdEmh7Ll7sh4Icy/s1600/IMG_0439.jpeg',
+    photo4:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidVlT_T6V3VhxMxC58J3ELcSAVhjdIghEL16UC06bxISysBcF1o4sr9MtzdeM7RS53TkMSNwD4S64E7VDbz3d-KaBda6qj45RMXFSMb9cq991faZGlLmlKCM0M50fM4hxtUmKgFGa3jbN1jetks8HXaa-U1O_yRy2imiIYjLmnClC4ILSoswpTcnnyGcRD/s1600/IMG_0436.jpeg',
+    barcelona:'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJczH1d0wlrKb4ViH7cDx1z5Tz0P9t1ssuPsvIZwU4UXJ15ZYyPfzFdKS6o9aybkedrUMi8ICsHhBB_NayKyRsy7_dJaPO-Ks_Q-9NaXD2eMUCQxKJxm5QlbGxPniRP6rQsHb_kH8iUrHQRfvUIFuuFoFZq55__6qXwlFZIZIN-g2P0fgMrAX8agVzDGuL/s1600/IMG_0437.jpeg'
+  };
+
+  const backgroundImages = {};
+
+  const fontStyles = {
+    henny:'Henny Penny',
+    mountains:'Mountains of Christmas',
+    sunshiney:'Sunshiney',
+    dancing:'Dancing Script',
+    pacifico:'Pacifico',
+    playfair:'Playfair Display',
+    cormorant:'Cormorant Garamond',
+    lora:'Lora',
+    caveat:'Caveat',
+    quicksand:'Quicksand',
+    dmsans:'DM Sans',
+    libre:'Libre Baskerville',
+    abril:'Abril Fatface',
+    typewriter:'Special Elite',
+    courier:'DM Mono',
+    georgia:'Georgia'
+  };
+
+  function say(message) {
+    status.textContent = message;
+  }
+
+  function wait(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+  }
+
+  function loadBackgroundImage(key) {
+    if (backgroundImages[key]) {
+      return Promise.resolve(backgroundImages[key]);
+    }
+
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+
+      img.onload = () => {
+        backgroundImages[key] = img;
+        resolve(img);
+      };
+
+      img.onerror = () => reject(new Error('Could not load this background image.'));
+      img.src = backgroundURLs[key];
+    });
+  }
+
+  async function openCamera() {
+    if (stream || busy) return;
+
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      say('Camera needs a secure HTTPS page and a supported browser.');
+      return;
+    }
+
+    openButton.disabled = true;
+    say('Opening your camera...');
+
+    try {
+      const newStream = await navigator.mediaDevices.getUserMedia({
+        video:{
+          facingMode:'user',
+          width:{ideal:1280},
+          height:{ideal:960}
+        },
+        audio:false
+      });
+
+      stream = newStream;
+      video.srcObject = stream;
+      await video.play();
+
+      placeholder.style.display = 'none';
+      closeButton.disabled = false;
+      takeButton.disabled = false;
+      say('Camera is ready. Let us take a picture.');
+    } catch (error) {
+      if (stream) stream.getTracks().forEach(track => track.stop());
+      stream = null;
+      openButton.disabled = false;
+      closeButton.disabled = true;
+      takeButton.disabled = true;
+      say('Could not open camera. Check camera permission and try again.');
+    }
+  }
+
+  function closeCamera() {
+    if (stream) {
+      stream.getTracks().forEach(track => track.stop());
+      stream = null;
+    }
+
+    video.srcObject = null;
+    placeholder.style.display = 'flex';
+    openButton.disabled = false;
+    closeButton.disabled = true;
+    takeButton.disabled = true;
+    say('Camera closed.');
+  }
+
+  async function runCountdown(seconds) {
+    if (seconds <= 0) return;
+
+    countdownBox.classList.add('show');
+
+    for (let n = seconds; n > 0; n--) {
+      countdownBox.textContent = String(n);
+      await wait(1000);
+    }
+
+    countdownBox.textContent = '';
+    countdownBox.classList.remove('show');
+  }
+
+  function capturePhoto() {
+    const w = video.videoWidth;
+    const h = video.videoHeight;
+
+    if (!w || !h) throw new Error('Camera is not ready yet.');
+
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+
+    const ctx = canvas.getContext('2d');
+    ctx.translate(w,0);
+    ctx.scale(-1,1);
+    ctx.drawImage(video,0,0,w,h);
+
+    return canvas;
+  }
+
+  async function takePhotos() {
+    if (!stream || busy) return;
+
+    busy = true;
+    photos = [];
+    result.style.display = 'none';
+    renderVersion++;
+
+    takeButton.disabled = true;
+    openButton.disabled = true;
+    closeButton.disabled = true;
+
+    const total = Number(quantity.value);
+    const seconds = Number(timer.value);
+
+    try {
+      for (let i=0; i<total; i++) {
+        say('Get ready! Photo ' + (i+1) + ' of ' + total);
+        await runCountdown(seconds);
+        photos.push(capturePhoto());
+
+        if (i < total-1) {
+          say('Photo ' + (i+1) + ' captured! Next one coming.');
+          await wait(850);
+        }
+      }
+
+      result.style.display = 'block';
+      await renderStrip();
+      say('Your photos are ready. Now decorate your strip.');
+      result.scrollIntoView({behavior:'smooth',block:'nearest'});
+    } catch (error) {
+      say(error.message || 'Something went wrong. Please try again.');
+    } finally {
+      countdownBox.textContent = '';
+      countdownBox.classList.remove('show');
+      busy = false;
+      takeButton.disabled = !stream;
+      openButton.disabled = !!stream;
+      closeButton.disabled = !stream;
+    }
+  }
+
+  function makeFilteredPhoto(source, mode) {
+    const canvas = document.createElement('canvas');
+    canvas.width = source.width;
+    canvas.height = source.height;
+
+    const ctx = canvas.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(source,0,0);
+
+    if (mode === 'original') return canvas;
+
+    const image = ctx.getImageData(0,0,canvas.width,canvas.height);
+    const data = image.data;
+
+    for (let i=0; i<data.length; i+=4) {
+      let r=data[i], g=data[i+1], b=data[i+2];
+
+      if (mode === 'bw') {
+        const gray=.299*r+.587*g+.114*b;
+        r=gray; g=gray; b=gray;
+      }
+      if (mode === 'warm') {
+        r=r*1.08+8;
+        g=g*1.015+2;
+        b=b*.88;
+      }
+      if (mode === 'vintage') {
+        const nr=.393*r+.769*g+.189*b;
+        const ng=.349*r+.686*g+.168*b;
+        const nb=.272*r+.534*g+.131*b;
+        r=nr*.92+8;
+        g=ng*.92+5;
+        b=nb*.92;
+      }
+      if (mode === 'soft') {
+        r=r*1.06+7;
+        g=g*1.045+7;
+        b=b*1.035+7;
+      }
+
+      data[i]=Math.max(0,Math.min(255,r));
+      data[i+1]=Math.max(0,Math.min(255,g));
+      data[i+2]=Math.max(0,Math.min(255,b));
+    }
+
+    ctx.putImageData(image,0,0);
+    return canvas;
+  }
+
+  function drawHeart(ctx,x,y,size,color) {
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.scale(size/30,size/30);
+    ctx.fillStyle=color;
+    ctx.beginPath();
+    ctx.moveTo(0,10);
+    ctx.bezierCurveTo(-28,-8,-14,-24,0,-10);
+    ctx.bezierCurveTo(14,-24,28,-8,0,10);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function drawSparkle(ctx,x,y,size,color) {
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.fillStyle=color;
+    ctx.beginPath();
+    ctx.moveTo(0,-size);
+    ctx.quadraticCurveTo(2,-2,size,0);
+    ctx.quadraticCurveTo(2,2,0,size);
+    ctx.quadraticCurveTo(-2,2,-size,0);
+    ctx.quadraticCurveTo(-2,-2,0,-size);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function drawCrown(ctx,x,y,size) {
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.scale(size/60,size/60);
+    ctx.fillStyle='#D6AD69';
+    ctx.strokeStyle='#A77F4F';
+    ctx.lineWidth=2;
+    ctx.beginPath();
+    ctx.moveTo(-27,-12);
+    ctx.lineTo(-18,10);
+    ctx.lineTo(0,4);
+    ctx.lineTo(18,10);
+    ctx.lineTo(27,-12);
+    ctx.lineTo(15,-3);
+    ctx.lineTo(0,-20);
+    ctx.lineTo(-15,-3);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawFlower(ctx,x,y,size) {
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.fillStyle='#DDA8A6';
+
+    for (let i=0;i<5;i++) {
+      ctx.save();
+      ctx.rotate(Math.PI*2*i/5);
+      ctx.beginPath();
+      ctx.ellipse(0,-size*.25,size*.15,size*.27,0,0,Math.PI*2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.fillStyle='#E8C77F';
+    ctx.beginPath();
+    ctx.arc(0,0,size*.12,0,Math.PI*2);
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function addStickers(ctx,w,h,type) {
+    const x=w*.84, y=h*.16;
+    const x2=w*.15, y2=h*.25;
+
+    if (type==='heart' || type==='mix') {
+      drawHeart(ctx,x,y,43,'#F4C4C5');
+      drawHeart(ctx,x2,y2,27,'#F7E3DF');
+    }
+    if (type==='crown' || type==='mix') drawCrown(ctx,x,y,53);
+    if (type==='sparkle' || type==='mix') {
+      drawSparkle(ctx,x,y,22,'#FFF0B9');
+      drawSparkle(ctx,x2,y2,15,'#FFFFFF');
+      drawSparkle(ctx,w*.72,h*.34,12,'#FFF0B9');
+    }
+    if (type==='flower' || type==='mix') {
+      drawFlower(ctx,x,y,43);
+      drawFlower(ctx,x2,y2,28);
+    }
+  }
+
+  function drawCover(ctx,img,x,y,w,h) {
+    const scale=Math.max(w/img.width,h/img.height);
+    const dw=img.width*scale;
+    const dh=img.height*scale;
+    ctx.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);
+  }
+
+  async function renderStrip() {
+    if (!photos.length) return;
+
+    const thisRender=++renderVersion;
+    let bgImage=null;
+    const selected=background.value;
+
+    if (backgroundURLs[selected]) {
+      try {
+        bgImage=await loadBackgroundImage(selected);
+      } catch (error) {
+        say('That background could not load. Please choose another one.');
+        return;
+      }
+    }
+
+    if (thisRender!==renderVersion) return;
+
+    if (uploadedBackground) {
+      bgImage=uploadedBackground;
+    }
+
+    const selectedFont=fontStyles[font.value] || 'Henny Penny';
+    const logoSizeNumber=Number(logoSize.value)||36;
+    logoSizeValue.textContent=String(logoSizeNumber);
+
+    try {
+      await document.fonts.load(logoSizeNumber+'px "'+selectedFont+'"');
+    } catch(error) {}
+
+    if (thisRender!==renderVersion) return;
+
+    const width=440;
+    const padding=25;
+    const photoHeight=285;
+    const photoWidth=width-padding*2;
+    const gap=13;
+    const footerHeight=112;
+    const topPadding=25;
+
+    const height=topPadding+
+      photos.length*photoHeight+
+      (photos.length-1)*gap+
+      footerHeight;
+
+    const canvas=document.createElement('canvas');
+    canvas.width=width;
+    canvas.height=height;
+
+    const ctx=canvas.getContext('2d');
+
+    if (bgImage) {
+      drawCover(ctx,bgImage,0,0,width,height);
+    } else {
+      ctx.fillStyle=customBg.value || '#FFF3CF';
+      ctx.fillRect(0,0,width,height);
+    }
+
+    let y=topPadding;
+
+    photos.forEach(source => {
+      const edited=makeFilteredPhoto(source,filter.value);
+      const scale=Math.max(photoWidth/edited.width,photoHeight/edited.height);
+      const drawWidth=edited.width*scale;
+      const drawHeight=edited.height*scale;
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(padding,y,photoWidth,photoHeight);
+      ctx.clip();
+
+      ctx.drawImage(
+        edited,
+        (width-drawWidth)/2,
+        y+(photoHeight-drawHeight)/2,
+        drawWidth,
+        drawHeight
+      );
+
+      const stickerLayer=document.createElement('canvas');
+      stickerLayer.width=photoWidth;
+      stickerLayer.height=photoHeight;
+      const stickerCtx=stickerLayer.getContext('2d');
+      addStickers(stickerCtx,photoWidth,photoHeight,sticker.value);
+      ctx.drawImage(stickerLayer,padding,y);
+      ctx.restore();
+
+      y+=photoHeight+gap;
+    });
+
+    const logoY=y+35;
+    ctx.textAlign='center';
+    ctx.textBaseline='middle';
+    ctx.fillStyle=logoColor.value;
+    ctx.font=logoSizeNumber+'px "'+selectedFont+'", Georgia, serif';
+    ctx.fillText('chielopptite',width/2,logoY,width-24);
+
+    ctx.fillStyle=subtitleColor.value;
+    ctx.font='10px "Mountains of Christmas", Georgia, serif';
+    ctx.fillText('A LITTLE PHOTOBOOTH',width/2,logoY+37,width-24);
+
+    if (thisRender!==renderVersion) return;
+    output.src=canvas.toDataURL('image/png');
+  }
+
+  async function savePhoto() {
+    if (!output.src) return;
+
+    try {
+      const response=await fetch(output.src);
+      const blob=await response.blob();
+      const file=new File([blob],'chielopptite-photostrip.png',{type:'image/png'});
+
+      const isAppleMobile=/iPhone|iPad|iPod/.test(navigator.userAgent) ||
+        (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+
+      if (isAppleMobile && navigator.share && navigator.canShare && navigator.canShare({files:[file]})) {
+        await navigator.share({files:[file],title:'chielopptite photostrip'});
+        return;
+      }
+
+      const url=URL.createObjectURL(blob);
+      const link=document.createElement('a');
+      link.href=url;
+      link.download='chielopptite-photostrip.png';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+
+      setTimeout(()=>URL.revokeObjectURL(url),1500);
+      say('Your photo strip is ready to save.');
+    } catch(error) {
+      const fallback=window.open(output.src,'_blank');
+      if (!fallback) say('Please allow pop-ups to open your photo.');
+      else say('Open the image, then press and hold to save it.');
+    }
+  }
+
+  function resetPhotos() {
+    photos=[];
+    renderVersion++;
+    output.removeAttribute('src');
+    result.style.display='none';
+    say(stream ? 'Ready for another photo session.' : 'Open the camera to begin.');
+  }
+
+  ownBg.addEventListener('change',function() {
+    const file=this.files && this.files[0];
+    if (!file) return;
+
+    if (!file.type.startsWith('image/')) {
+      say('Please choose an image file.');
+      return;
+    }
+
+    const reader=new FileReader();
+    reader.onload=function(event) {
+      const img=new Image();
+      img.onload=function() {
+        uploadedBackground=img;
+        renderStrip();
+        say('Your own background has been added.');
+      };
+      img.onerror=function() {
+        say('Could not open that background image.');
+      };
+      img.src=event.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  openButton.addEventListener('click',openCamera);
+  closeButton.addEventListener('click',closeCamera);
+  takeButton.addEventListener('click',takePhotos);
+  $('.cp-save').addEventListener('click',savePhoto);
+  $('.cp-again').addEventListener('click',resetPhotos);
+
+  background.addEventListener('change',function() {
+    uploadedBackground=null;
+    ownBg.value='';
+    renderStrip();
+  });
+
+  customBg.addEventListener('input',function() {
+    uploadedBackground=null;
+    background.value='cream';
+    ownBg.value='';
+    renderStrip();
+  });
+
+  filter.addEventListener('change',renderStrip);
+  sticker.addEventListener('change',renderStrip);
+  font.addEventListener('change',renderStrip);
+  logoColor.addEventListener('input',renderStrip);
+  subtitleColor.addEventListener('input',renderStrip);
+
+  logoSize.addEventListener('input',function() {
+    logoSizeValue.textContent=this.value;
+    renderStrip();
+  });
+
+  window.addEventListener('pagehide',function() {
+    if (stream) {
+      stream.getTracks().forEach(track=>track.stop());
+      stream=null;
+    }
+  });
+})();
+</script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

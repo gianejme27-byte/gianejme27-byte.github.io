@@ -1,0 +1,224 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML21</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chielo-bag-final">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Princess+Sofia&display=swap');
+
+    #chielo-bag-final {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    #chielo-bag-final .bag-scene {
+      position: relative;
+      width: 100%;
+      max-width: 760px;
+      height: 235px;
+      margin: 0 auto;
+      overflow: hidden;
+      box-sizing: border-box;
+      border: 6px solid #fff;
+      border-radius: 38px;
+      background: #fbf0ce;
+      transition: height .7s cubic-bezier(.2,.8,.2,1);
+      isolation: isolate;
+      cursor: pointer;
+    }
+
+    #chielo-bag-final .bag-title {
+      position: absolute;
+      z-index: 10;
+      top: 5px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      color: #a52d60;
+      font-family: 'Princess Sofia', cursive;
+      font-size: 21px;
+      line-height: 1.3;
+      pointer-events: none;
+    }
+
+    #chielo-bag-final .main-bag {
+      position: absolute;
+      z-index: 5;
+      left: 50%;
+      bottom: 0;
+      width: 94%;
+      max-width: 650px;
+      height: 88%;
+      object-fit: contain;
+      object-position: center bottom;
+      transform: translateX(-50%);
+      transition: transform .7s cubic-bezier(.2,.8,.2,1);
+      pointer-events: none;
+    }
+
+    #chielo-bag-final .bag-item {
+      position: absolute;
+      z-index: 3;
+      height: auto;
+      object-fit: contain;
+      opacity: 0;
+      transform: translate(-50%, 25px) scale(.65);
+      transition:
+        opacity .35s ease,
+        transform .65s cubic-bezier(.2,.8,.2,1);
+      pointer-events: none;
+    }
+
+    #chielo-bag-final .item-1 {
+      left: 22%; top: 37%; width: 43%;
+      transition-delay: .10s;
+    }
+
+    #chielo-bag-final .item-2 {
+      left: 43%; top: 24%; width: 45%;
+      transition-delay: .16s;
+    }
+
+    #chielo-bag-final .item-3 {
+      left: 64%; top: 34%; width: 43%;
+      transition-delay: .22s;
+    }
+
+    #chielo-bag-final .item-4 {
+      left: 80%; top: 42%; width: 39%;
+      transition-delay: .28s;
+    }
+
+    #chielo-bag-final .item-5 {
+      left: 17%; top: 56%; width: 39%;
+      transition-delay: .34s;
+    }
+
+    #chielo-bag-final .item-6 {
+      left: 83%; top: 58%; width: 39%;
+      transition-delay: .40s;
+    }
+
+    #chielo-bag-final .item-7 {
+      left: 36%; top: 51%; width: 45%;
+      transition-delay: .46s;
+    }
+
+    #chielo-bag-final .item-8 {
+      left: 66%; top: 53%; width: 44%;
+      transition-delay: .52s;
+    }
+
+    #chielo-bag-final .item-9 {
+      left: 28%; top: 18%; width: 38%;
+      transition-delay: .58s;
+    }
+
+    #chielo-bag-final .item-10 {
+      left: 73%; top: 21%; width: 39%;
+      transition-delay: .64s;
+    }
+
+    #chielo-bag-final .item-11 {
+      left: 51%; top: 13%; width: 40%;
+      transition-delay: .70s;
+    }
+
+    /* SAAT KURSOR DIARAHKAN */
+    #chielo-bag-final .bag-scene:hover,
+    #chielo-bag-final .bag-scene.active {
+      height: 390px;
+    }
+
+    #chielo-bag-final .bag-scene:hover .main-bag,
+    #chielo-bag-final .bag-scene.active .main-bag {
+      transform: translate(-50%, 12px);
+    }
+
+    #chielo-bag-final .bag-scene:hover .bag-item,
+    #chielo-bag-final .bag-scene.active .bag-item {
+      opacity: 1;
+      transform: translate(-50%, 0) scale(1);
+    }
+
+    @media (max-width: 600px) {
+      #chielo-bag-final .bag-scene {
+        height: 210px;
+        border-radius: 30px;
+      }
+
+      #chielo-bag-final .bag-title {
+        font-size: 19px;
+      }
+
+      #chielo-bag-final .main-bag {
+        width: 98%;
+        height: 86%;
+      }
+
+      #chielo-bag-final .bag-scene.active {
+        height: 350px;
+      }
+
+      #chielo-bag-final .bag-scene.active .main-bag {
+        transform: translate(-50%, 10px);
+      }
+
+      #chielo-bag-final .bag-scene:hover .main-bag {
+        transform: translateX(-50%);
+      }
+
+      #chielo-bag-final .bag-scene:hover .bag-item {
+        opacity: 0;
+        transform: translate(-50%, 25px) scale(.65);
+      }
+    }
+  </style>
+
+  <div class="bag-scene">
+    <div class="bag-title">Whats in my bag</div>
+
+    <img class="bag-item item-1" src="https://basepic.com/7qbG4eCK.png" alt="">
+    <img class="bag-item item-2" src="https://basepic.com/btcgfhuP.png" alt="">
+    <img class="bag-item item-3" src="https://basepic.com/mqRBUmbH.png" alt="">
+    <img class="bag-item item-4" src="https://basepic.com/K9JUWANe.png" alt="">
+    <img class="bag-item item-5" src="https://basepic.com/EtAcADn2.png" alt="">
+    <img class="bag-item item-6" src="https://basepic.com/VMK4dByi.png" alt="">
+    <img class="bag-item item-7" src="https://basepic.com/VR8spRFR.png" alt="">
+    <img class="bag-item item-8" src="https://basepic.com/3d9LMTLL.png" alt="">
+    <img class="bag-item item-9" src="https://basepic.com/bDkQ3f58.png" alt="">
+    <img class="bag-item item-10" src="https://basepic.com/XvWKyFn5.png" alt="">
+    <img class="bag-item item-11" src="https://basepic.com/UrzcrYH8.png" alt="">
+
+    <img class="main-bag" src="https://basepic.com/puymqxRq.png" alt="Bag">
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById('chielo-bag-final');
+      if (!root) return;
+
+      var scene = root.querySelector('.bag-scene');
+
+      scene.addEventListener('click', function () {
+        if (window.matchMedia('(hover: none)').matches) {
+          scene.classList.toggle('active');
+        }
+      });
+    })();
+  </script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

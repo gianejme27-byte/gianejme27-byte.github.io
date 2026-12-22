@@ -1,0 +1,595 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML9</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div class="watching-widget" id="WatchingWidget">
+
+  <div class="watching-header">
+    <span class="rec-dot"></span>now watching
+  </div>
+
+  <div class="watching-content">
+    <div class="poster-wrapper">
+      <img class="watching-poster" alt="">
+      <div class="poster-fallback">✧</div>
+    </div>
+
+    <div class="watching-details">
+      <div class="watching-title"></div>
+
+      <div class="watching-info">
+        <span class="label">status:</span>
+        <span class="val status"></span>
+      </div>
+
+      <div class="watching-info episode-row">
+        <span class="label">episode:</span>
+        <span class="val episode"></span>
+      </div>
+
+      <div class="watching-info">
+        <span class="label">rating:</span>
+        <span class="stars"></span>
+      </div>
+
+      <div class="watching-progress">
+        <div class="watching-progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-controls">
+    <button class="page-arrow prev" type="button" aria-label="Previous show">‹</button>
+    <div class="page-dots"></div>
+    <button class="page-arrow next" type="button" aria-label="Next show">›</button>
+  </div>
+
+  <div class="page-count"></div>
+
+</div>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital@0;1');
+
+#WatchingWidget {
+  --ww-accent: #9e1a59;
+  --ww-accent-dark: #7e1749;
+  --ww-text: #4d3310;
+  --ww-soft: #a87888;
+  --ww-line: #c7889d;
+  --ww-blush: #f1dde0;
+  --ww-cream: #fbf3ee;
+}
+
+#WatchingWidget {
+  max-width: 280px;
+  margin: 16px auto;
+  padding: 0;
+  text-align: center;
+  color: var(--ww-text);
+  font-family: 'EB Garamond', Georgia, serif;
+  position: relative;
+}
+
+#WatchingWidget * {
+  box-sizing: border-box;
+}
+
+#WatchingWidget .watching-header {
+  margin-bottom: 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed var(--ww-line);
+  color: var(--ww-accent);
+  font-family: 'Tangerine', cursive;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: lowercase;
+}
+
+#WatchingWidget .rec-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: var(--ww-accent);
+  vertical-align: middle;
+  animation: ww-pulse 1.8s ease-out infinite;
+}
+
+#WatchingWidget .watching-content {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  min-width: 0;
+  text-align: left;
+  transition: opacity .22s ease, transform .22s ease;
+}
+
+#WatchingWidget .watching-content.is-changing {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+#WatchingWidget .poster-wrapper {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+#WatchingWidget .watching-poster {
+  width: 90px;
+  height: 125px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--ww-line);
+  border-radius: 3px;
+  box-shadow: 0 3px 10px rgba(98,74,55,.18);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+#WatchingWidget:hover .watching-poster {
+  box-shadow: 0 0 12px rgba(158,26,89,.35), 0 4px 12px rgba(98,74,55,.2);
+  transform: scale(1.04);
+}
+
+#WatchingWidget .poster-fallback {
+  display: none;
+  width: 90px;
+  height: 125px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--ww-line);
+  border-radius: 3px;
+  background: linear-gradient(160deg, var(--ww-cream), var(--ww-blush));
+  box-shadow: 0 3px 10px rgba(98,74,55,.18);
+  color: var(--ww-accent);
+  font-size: 24px;
+}
+
+#WatchingWidget .poster-wrapper.no-poster .poster-fallback {
+  display: flex;
+}
+
+#WatchingWidget .poster-wrapper.no-poster .watching-poster {
+  display: none;
+}
+
+#WatchingWidget .watching-details {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#WatchingWidget .watching-title {
+  margin: 0 0 8px !important;
+  color: var(--ww-accent) !important;
+  font-family: 'Tangerine', cursive !important;
+  font-size: 34px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  letter-spacing: 0 !important;
+  line-height: 1 !important;
+  text-transform: none !important;
+}
+
+#WatchingWidget .watching-title a {
+  color: var(--ww-accent) !important;
+  text-decoration: none !important;
+  border-bottom: 1px dotted var(--ww-line);
+}
+
+#WatchingWidget .watching-title a:hover {
+  color: var(--ww-accent-dark) !important;
+  border-bottom-color: var(--ww-accent);
+}
+
+#WatchingWidget .watching-info {
+  margin: 3px 0 !important;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ww-text);
+}
+
+#WatchingWidget .label {
+  color: var(--ww-soft);
+  font-size: 14px;
+  font-style: italic;
+  text-transform: lowercase;
+}
+
+#WatchingWidget .val {
+  color: var(--ww-text);
+  font-style: italic;
+}
+
+/* STAR GRAPHICS */
+#WatchingWidget .stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  vertical-align: middle;
+  white-space: nowrap;
+  height: 15px;
+}
+
+#WatchingWidget .star-shape {
+  display: inline-block;
+  flex: 0 0 13px;
+  width: 13px;
+  height: 13px;
+  background: #ead1d9;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 94%,
+    50% 72%,
+    21% 94%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+#WatchingWidget .star-shape.full {
+  background: var(--ww-accent);
+}
+
+#WatchingWidget .star-shape.half {
+  background: linear-gradient(
+    90deg,
+    var(--ww-accent) 50%,
+    #ead1d9 50%
+  );
+}
+
+#WatchingWidget .watching-progress {
+  display: none;
+  height: 3px;
+  margin-top: 10px;
+  border-radius: 3px;
+  background: var(--ww-blush);
+}
+
+#WatchingWidget .watching-progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--ww-accent);
+  transition: width .7s ease;
+}
+
+/* CONTROLS */
+#WatchingWidget .page-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+#WatchingWidget .page-arrow {
+  padding: 0 5px;
+  background: transparent;
+  border: none;
+  color: var(--ww-line);
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color .25s ease;
+}
+
+#WatchingWidget .page-arrow:hover {
+  color: var(--ww-accent);
+}
+
+#WatchingWidget .page-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#WatchingWidget .page-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--ww-line);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background .25s ease, border-color .25s ease;
+}
+
+#WatchingWidget .page-dot.active {
+  background: var(--ww-accent);
+  border-color: var(--ww-accent);
+}
+
+#WatchingWidget .page-count {
+  margin-top: 4px;
+  color: var(--ww-soft);
+  font-size: 13px;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+@keyframes ww-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(158,26,89,.55); }
+  70% { box-shadow: 0 0 0 7px rgba(158,26,89,0); }
+  100% { box-shadow: 0 0 0 0 rgba(158,26,89,0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #WatchingWidget *,
+  #WatchingWidget::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 380px) {
+  #WatchingWidget .watching-poster,
+  #WatchingWidget .poster-fallback {
+    width: 72px;
+    height: 100px;
+  }
+
+  #WatchingWidget .watching-content {
+    gap: 12px;
+  }
+}
+</style>
+
+<script>
+(function () {
+  var widget = document.getElementById('WatchingWidget');
+
+  if (!widget || widget.dataset.initialized === 'true') return;
+  widget.dataset.initialized = 'true';
+
+  var shows = [
+    {
+      title: 'Superman',
+      poster: [
+        'https://townsquare.media/site/442/files/2025/05/attachment-SPRMAN_VERT_MAIN_2764x4096_DOM.jpg?q=75&w=1620'
+      ],
+      status: 'watched',
+      rating: 4.5,
+      episode: ''
+    },
+    {
+      title: 'Gossip Girl',
+      poster: [
+        'https://image.tmdb.org/t/p/original/kf6xNhONTKoYtYGyT0to9hs8405.jpg'
+      ],
+      status: 'watching',
+      rating: 5,
+      episode: 's2e11'
+    },
+    {
+      title: 'Dirty Dancing',
+      poster: [
+        'https://filmartgallery.com/cdn/shop/products/Dirty-Dancing-Vintage-Movie-Poster-Original_5000x.jpg?v=1771952504'
+      ],
+      status: 'watching',
+      rating: 4,
+      episode: ''
+    },
+    {
+      title: 'Doctor X',
+      poster: [
+        'https://pbcdnw.aoneroom.com/image/2026/09/24/77b7fb308a77291cd6b052022eb3758f.jpg'
+      ],
+      status: 'watching',
+      rating: 4.5,
+      episode: ''
+    },
+    {
+      title: 'Harry Potter',
+      poster: [
+        'https://www.movieposters.com/cdn/shop/files/harry-potter-and-the-philosophers-stone_696a749c_1024x1024.jpg?v=1762977151',
+        'https://media.harrypotterfanzone.com/philosophers-stone-the-magic-begins.jpg',
+        'https://www.originalfilmart.co.uk/cdn/shop/files/harry_potter_and_the_sorcerers_stone_2001_original_film_art_600x.webp?v=1684872812'
+      ],
+      status: 'rewatching',
+      rating: 4.5,
+      episode: ''
+    }
+  ];
+
+  var AUTO_MS = 8000;
+
+  var current = 0;
+  var timer = null;
+  var startX = 0;
+  var posterAttempt = 0;
+
+  var content = widget.querySelector('.watching-content');
+  var posterWrap = widget.querySelector('.poster-wrapper');
+  var poster = widget.querySelector('.watching-poster');
+  var title = widget.querySelector('.watching-title');
+  var status = widget.querySelector('.status');
+  var episode = widget.querySelector('.episode');
+  var episodeRow = widget.querySelector('.episode-row');
+  var stars = widget.querySelector('.stars');
+  var progress = widget.querySelector('.watching-progress');
+  var fill = widget.querySelector('.watching-progress-fill');
+  var controls = widget.querySelector('.page-controls');
+  var dots = widget.querySelector('.page-dots');
+  var count = widget.querySelector('.page-count');
+  var prev = widget.querySelector('.prev');
+  var next = widget.querySelector('.next');
+
+  function loadPoster(show) {
+    posterAttempt = 0;
+    posterWrap.classList.remove('no-poster');
+
+    if (!show.poster || !show.poster.length) {
+      poster.removeAttribute('src');
+      posterWrap.classList.add('no-poster');
+      return;
+    }
+
+    poster.src = show.poster[posterAttempt];
+  }
+
+  poster.addEventListener('error', function () {
+    var show = shows[current];
+
+    posterAttempt++;
+
+    if (show.poster && posterAttempt < show.poster.length) {
+      poster.src = show.poster[posterAttempt];
+    } else {
+      posterWrap.classList.add('no-poster');
+    }
+  });
+
+  function renderStars(rating) {
+    stars.innerHTML = '';
+
+    for (var i = 0; i < 5; i++) {
+      var star = document.createElement('span');
+      star.className = 'star-shape';
+
+      if (rating >= i + 1) {
+        star.classList.add('full');
+      } else if (rating > i) {
+        star.classList.add('half');
+      }
+
+      stars.appendChild(star);
+    }
+  }
+
+  function render() {
+    var show = shows[current];
+
+    title.textContent = show.title;
+
+    loadPoster(show);
+
+    status.textContent = show.status;
+
+    if (show.episode) {
+      episode.textContent = show.episode;
+      episodeRow.style.display = '';
+    } else {
+      episode.textContent = '';
+      episodeRow.style.display = 'none';
+    }
+
+    renderStars(show.rating);
+
+    progress.style.display = 'none';
+
+    count.textContent = (current + 1) + ' / ' + shows.length;
+
+    dots.querySelectorAll('.page-dot').forEach(function (dot, index) {
+      dot.classList.toggle('active', index === current);
+      dot.setAttribute(
+        'aria-current',
+        index === current ? 'true' : 'false'
+      );
+    });
+  }
+
+  function goTo(index) {
+    content.classList.add('is-changing');
+
+    setTimeout(function () {
+      current = index;
+      render();
+      content.classList.remove('is-changing');
+    }, 220);
+  }
+
+  function step(dir) {
+    goTo((current + dir + shows.length) % shows.length);
+  }
+
+  function stop() {
+    if (timer) clearInterval(timer);
+    timer = null;
+  }
+
+  function start() {
+    stop();
+
+    if (AUTO_MS && shows.length > 1) {
+      timer = setInterval(function () {
+        step(1);
+      }, AUTO_MS);
+    }
+  }
+
+  shows.forEach(function (show, index) {
+    var dot = document.createElement('button');
+
+    dot.type = 'button';
+    dot.className = 'page-dot';
+    dot.setAttribute('aria-label', 'Show ' + (index + 1) + ': ' + show.title);
+
+    dot.addEventListener('click', function () {
+      goTo(index);
+      start();
+    });
+
+    dots.appendChild(dot);
+  });
+
+  prev.addEventListener('click', function () {
+    step(-1);
+    start();
+  });
+
+  next.addEventListener('click', function () {
+    step(1);
+    start();
+  });
+
+  widget.addEventListener('mouseenter', stop);
+  widget.addEventListener('mouseleave', start);
+
+  widget.addEventListener('touchstart', function (e) {
+    startX = e.touches[0].clientX;
+  }, { passive: true });
+
+  widget.addEventListener('touchend', function (e) {
+    var dx = e.changedTouches[0].clientX - startX;
+
+    if (Math.abs(dx) > 40) {
+      step(dx < 0 ? 1 : -1);
+      start();
+    }
+  }, { passive: true });
+
+  if (shows.length === 1) {
+    controls.style.display = 'none';
+    count.style.display = 'none';
+  }
+
+  render();
+  start();
+})();
+</script>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

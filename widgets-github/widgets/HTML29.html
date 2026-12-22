@@ -1,0 +1,351 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML29</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Princess+Sofia&display=swap');
+
+/* =================================
+   CHILLA'S DREAM COUNTRIES
+   PENGATURAN BACKGROUND
+================================= */
+
+.chilla-dream {
+  --dream-bg-size: 100% auto;
+  --dream-bg-position: center center;
+
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 17px 10px 14px;
+  margin: 12px auto;
+
+  background-color: #fff8df;
+  background-image: url('https://basepic.com/aCRi5qHV.jpg');
+  background-size: var(--dream-bg-size);
+  background-position: var(--dream-bg-position);
+  background-repeat: no-repeat;
+
+  border: 1px solid #f7ebc9;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 0 15px rgba(255,255,255,.65),
+    0 3px 10px rgba(190,166,119,.09);
+
+  overflow: hidden;
+}
+
+.chilla-dream-title {
+  font-family: 'Princess Sofia', cursive;
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: normal;
+  color: #d985a5;
+  text-align: center;
+  margin: 0 0 2px;
+  text-shadow: 0 1px 2px #fff;
+}
+
+.chilla-dream-subtitle {
+  font-family: Georgia, serif;
+  color: #c1a98c;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  text-align: center;
+  margin: 0 0 14px;
+}
+
+.chilla-dream-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+.chilla-dream-track {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px 0 13px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.chilla-dream-track::-webkit-scrollbar {
+  display: none;
+}
+
+.chilla-country {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  box-sizing: border-box;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.chilla-country-photo {
+  width: 100%;
+  height: 145px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.chilla-country-photo img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: auto;
+  filter:
+    drop-shadow(0 4px 4px rgba(130,105,75,.17))
+    drop-shadow(0 0 7px rgba(255,255,255,.9));
+  transition: transform .35s ease, filter .35s ease;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.chilla-country-name {
+  font-family: Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  color: #a9828d;
+  margin-top: 10px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+@media (hover:hover) {
+  .chilla-country:hover img {
+    transform: translateY(-5px) scale(1.06);
+    filter:
+      drop-shadow(0 7px 5px rgba(130,105,75,.2))
+      drop-shadow(0 0 12px rgba(235,166,192,.6));
+  }
+}
+
+.chilla-dream-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 1px;
+}
+
+.chilla-dream-arrow {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  border: 1px solid #f0dfc2;
+  border-radius: 50%;
+  background: rgba(255,253,245,.92);
+  color: #cb8ba2;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(160,130,90,.1);
+  transition: all .25s ease;
+}
+
+.chilla-dream-arrow:hover {
+  background: #fceaf0;
+  color: #b96d8a;
+  transform: scale(1.1);
+  box-shadow: 0 0 9px rgba(226,164,188,.5);
+}
+
+.chilla-dream-hint {
+  font-family: Georgia, serif;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+  color: #b9a38b;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .chilla-dream-title {
+    font-size: 23px;
+  }
+
+  .chilla-country-photo {
+    height: 145px;
+  }
+}
+</style>
+
+<div class="chilla-dream">
+
+  <div class="chilla-dream-title">Chilla's Dream Countries</div>
+  <div class="chilla-dream-subtitle">PLACES I DREAM OF VISITING</div>
+
+  <div class="chilla-dream-window">
+    <div class="chilla-dream-track" id="chillaDreamCountries">
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/HEqM4ejZ.jpg" alt="United Kingdom"></div>
+        <div class="chilla-country-name">UNITED KINGDOM</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/xJyG7FsE.jpg" alt="Spain"></div>
+        <div class="chilla-country-name">SPAIN</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/D3cnzZ2g.jpg" alt="France"></div>
+        <div class="chilla-country-name">FRANCE</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/5PQ64GkR.jpg" alt="Argentina"></div>
+        <div class="chilla-country-name">ARGENTINA</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/YNWjChqa.jpg" alt="United States"></div>
+        <div class="chilla-country-name">UNITED STATES</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/rrm6eNmm.jpg" alt="Italy"></div>
+        <div class="chilla-country-name">ITALY</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/8bPGUFTH.jpg" alt="Netherlands"></div>
+        <div class="chilla-country-name">NETHERLANDS</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/izLDrreA.jpg" alt="Germany"></div>
+        <div class="chilla-country-name">GERMANY</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/k9j8wFTS.jpg" alt="Japan"></div>
+        <div class="chilla-country-name">JAPAN</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/uCQv33nX.jpg" alt="Finland"></div>
+        <div class="chilla-country-name">FINLAND</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/RxqtsL7z.jpg" alt="Greece"></div>
+        <div class="chilla-country-name">GREECE</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/dDwkRy3W.jpg" alt="Denmark"></div>
+        <div class="chilla-country-name">DENMARK</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/aYqNYUaA.jpg" alt="Switzerland"></div>
+        <div class="chilla-country-name">SWITZERLAND</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/VrVngjdh.jpg" alt="Austria"></div>
+        <div class="chilla-country-name">AUSTRIA</div>
+      </div>
+
+      <div class="chilla-country">
+        <div class="chilla-country-photo"><img src="https://basepic.com/z59cx4JJ.jpg" alt="New Zealand"></div>
+        <div class="chilla-country-name">NEW ZEALAND</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="chilla-dream-controls">
+    <button class="chilla-dream-arrow" type="button" onclick="chillaDreamMove(-1)">←</button>
+
+    <span class="chilla-dream-hint">EXPLORE COUNTRIES</span>
+
+    <button class="chilla-dream-arrow" type="button" onclick="chillaDreamMove(1)">→</button>
+  </div>
+
+</div>
+
+<script>
+(function() {
+  var track = document.getElementById('chillaDreamCountries');
+  if (!track || track.dataset.loopReady) return;
+
+  track.dataset.loopReady = 'true';
+
+  var originalItems = Array.from(track.children);
+  var total = originalItems.length;
+  var index = 0;
+  var gap = 12;
+  var busy = false;
+
+  function getDistance() {
+    return track.clientWidth + gap;
+  }
+
+  function goToSlide(nextIndex, animate) {
+    index = (nextIndex + total) % total;
+
+    track.scrollTo({
+      left: index * getDistance(),
+      behavior: animate ? 'smooth' : 'auto'
+    });
+  }
+
+  window.chillaDreamMove = function(direction) {
+    if (busy) return;
+    busy = true;
+
+    var nextIndex = (index + direction + total) % total;
+
+    if (nextIndex === 0 && direction === 1) {
+      goToSlide(0, false);
+    } else if (nextIndex === total - 1 && direction === -1) {
+      goToSlide(total - 1, false);
+    } else {
+      goToSlide(nextIndex, true);
+    }
+
+    setTimeout(function() {
+      busy = false;
+    }, 450);
+  };
+
+  track.addEventListener('scroll', function() {
+    var nearest = Math.round(track.scrollLeft / getDistance());
+    index = Math.max(0, Math.min(total - 1, nearest));
+  }, { passive: true });
+
+  window.addEventListener('resize', function() {
+    goToSlide(index, false);
+  });
+})();
+</script>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

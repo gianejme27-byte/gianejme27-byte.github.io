@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:transparent}iframe{display:block;width:100%;border:0;margin:0 0 10px;height:200px}iframe.full{position:fixed;inset:0;width:100vw;height:100vh!important;z-index:9;margin:0}</style><body><script>
+var ids=(new URLSearchParams(location.search).get('w')||'').split(',').filter(Boolean);
+ids.forEach(function(id){var f=document.createElement('iframe');f.src='widgets/'+id.replace(/[^\w-]/g,'')+'.html';f.allow='camera; autoplay; fullscreen; encrypted-media; clipboard-write';document.body.appendChild(f)});
+addEventListener('message',function(e){var f=[].find.call(document.querySelectorAll('iframe'),function(i){return i.contentWindow===e.source});if(!f||!e.data)return;
+ if(e.data.doo==='height')f.style.height=e.data.h+'px';
+ if(e.data.doo==='full'){f.classList.toggle('full',e.data.on);if(parent!==window)parent.postMessage(e.data,'*')}});
+</script>

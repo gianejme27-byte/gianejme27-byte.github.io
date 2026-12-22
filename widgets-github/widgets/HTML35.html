@@ -1,0 +1,196 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML35</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="chilla-photo-slider">
+<style>
+#chilla-photo-slider{
+  width:100%;
+  max-width:900px;
+  margin:0 auto;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  background:transparent;
+  overflow:visible;
+}
+#chilla-photo-slider *{box-sizing:border-box}
+
+#chilla-photo-slider .cps-view{
+  flex:1;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+  padding:45px 5px 55px;
+  perspective:1100px;
+}
+
+#chilla-photo-slider .cps-image{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  background:transparent;
+  border:0;
+  opacity:1;
+  transform:translateY(0) scale(1);
+  animation:cps-float 3s ease-in-out infinite;
+  filter:
+    drop-shadow(0 12px 7px rgba(65,45,50,.20))
+    drop-shadow(0 24px 18px rgba(65,45,50,.15));
+  transition:
+    transform .4s cubic-bezier(.2,.8,.2,1),
+    filter .4s ease,
+    opacity .2s ease;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+
+@keyframes cps-float{
+  0%,100%{
+    transform:translateY(0) rotate(-.4deg);
+  }
+  50%{
+    transform:translateY(-17px) rotate(.4deg);
+  }
+}
+
+#chilla-photo-slider .cps-image:hover{
+  animation-play-state:paused;
+  transform:translateY(-24px) scale(1.12) rotate(0deg);
+  filter:
+    drop-shadow(0 0 6px rgba(255,255,255,1))
+    drop-shadow(0 0 15px rgba(255,255,255,.95))
+    drop-shadow(0 0 27px rgba(255,255,255,.7))
+    drop-shadow(0 22px 10px rgba(55,40,45,.23))
+    drop-shadow(0 36px 22px rgba(55,40,45,.17));
+}
+
+#chilla-photo-slider .cps-image.changing{
+  opacity:0;
+}
+
+#chilla-photo-slider .cps-arrow{
+  flex:none;
+  width:27px;
+  height:46px;
+  padding:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:0;
+  background:transparent;
+  color:#986477;
+  font-family:Georgia,serif;
+  font-size:40px;
+  line-height:1;
+  cursor:pointer;
+  transition:transform .25s ease,color .25s ease,text-shadow .25s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+#chilla-photo-slider .cps-arrow:hover{
+  color:#fff;
+  transform:scale(1.3);
+  text-shadow:0 0 5px #fff,0 0 13px rgba(255,255,255,.95);
+}
+
+@media(max-width:480px){
+  #chilla-photo-slider{
+    max-width:100%;
+    gap:0;
+  }
+  #chilla-photo-slider .cps-view{
+    padding:30px 2px 40px;
+  }
+  #chilla-photo-slider .cps-arrow{
+    width:22px;
+    font-size:32px;
+  }
+  @keyframes cps-float{
+    0%,100%{transform:translateY(0) rotate(-.4deg)}
+    50%{transform:translateY(-11px) rotate(.4deg)}
+  }
+}
+</style>
+
+<button class="cps-arrow cps-prev" type="button" aria-label="Previous photo">‹</button>
+
+<div class="cps-view">
+  <img class="cps-image" src="https://basepic.com/znCZDGYY.jpg" alt="Photo 1" draggable="false">
+</div>
+
+<button class="cps-arrow cps-next" type="button" aria-label="Next photo">›</button>
+
+<script>
+(function(){
+  const root=document.getElementById('chilla-photo-slider');
+  if(!root || root.dataset.ready==='yes')return;
+  root.dataset.ready='yes';
+
+  const photos=[
+    'https://basepic.com/znCZDGYY.jpg',
+    'https://basepic.com/BEYvYjxc.jpg',
+    'https://basepic.com/szQRgKwQ.jpg',
+    'https://basepic.com/mkeJx4RC.jpg'
+  ];
+
+  const img=root.querySelector('.cps-image');
+  const prev=root.querySelector('.cps-prev');
+  const next=root.querySelector('.cps-next');
+
+  let current=0;
+
+  const cache=photos.map(src=>{
+    const picture=new Image();
+    picture.src=src;
+    return picture;
+  });
+
+  function showPhoto(index){
+    current=(index+photos.length)%photos.length;
+    const selectedIndex=current;
+    const selected=photos[selectedIndex];
+
+    img.classList.add('changing');
+
+    function update(){
+      if(current!==selectedIndex)return;
+      img.src=selected;
+      img.alt='Photo '+(selectedIndex+1);
+      img.classList.remove('changing');
+    }
+
+    if(cache[selectedIndex].complete && cache[selectedIndex].naturalWidth>0){
+      update();
+    }else{
+      cache[selectedIndex].onload=update;
+      cache[selectedIndex].onerror=()=>{
+        if(current===selectedIndex)img.classList.remove('changing');
+      };
+    }
+  }
+
+  prev.addEventListener('click',()=>showPhoto(current-1));
+  next.addEventListener('click',()=>showPhoto(current+1));
+})();
+</script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>

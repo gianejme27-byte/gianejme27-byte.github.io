@@ -1,0 +1,252 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base target="_blank"><title>HTML26</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Henny+Penny&family=Love+Ya+Like+A+Sister&family=Mountains+of+Christmas:wght@400;700&family=Princess+Sofia&family=Mystery+Quest&display=swap"><style>body{margin:0;background:transparent;font-family:'Mountains of Christmas',cursive;color:#593d39}#w{display:flow-root}#chilla-running-banner{margin-top:0!important}</style></head><body><div id="w">
+<div id="singers-polaroid">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Courier+Prime:wght@400;700&display=swap');
+
+    #singers-polaroid {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto;
+      padding: 8px 3px 12px;
+      box-sizing: border-box;
+      text-align: center;
+      background: transparent;
+    }
+
+    #singers-polaroid .sp-title {
+      font-family: 'Henny Penny', cursive;
+      color: #e879a9;
+      font-size: 19px;
+      font-weight: normal;
+      line-height: 1.4;
+      margin: 0 0 12px;
+      padding: 0;
+      text-shadow:
+        1px 1px 0 #c9578c,
+        2px 2px 0 #f5b5d0,
+        3px 3px 4px rgba(139, 75, 103, .25);
+    }
+
+    #singers-polaroid .sp-stage {
+      width: 100%;
+      height: 265px;
+      position: relative;
+      cursor: pointer;
+      perspective: 900px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    #singers-polaroid .sp-card {
+      position: absolute;
+      top: 4px;
+      left: 50%;
+      width: 230px;
+      max-width: 86%;
+      height: auto;
+      padding: 9px 9px 3px;
+      box-sizing: border-box;
+      background: #fff;
+      box-shadow: 0 3px 12px rgba(70, 48, 48, .20);
+      transition: transform .4s ease, opacity .35s ease;
+      transform-origin: center center;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #singers-polaroid .sp-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      object-fit: cover;
+      object-position: center;
+      background: #f5f0ed;
+      pointer-events: none;
+    }
+
+    #singers-polaroid .sp-name {
+      width: 100%;
+      min-height: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-sizing: border-box;
+      padding: 2px 2px 0;
+      color: #51433d;
+      font-family: 'Courier Prime', Courier, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.1;
+      text-align: center;
+    }
+
+    /* GESER KE KANAN, TAPI TETAP DEKAT DENGAN TUMPUKAN */
+    #singers-polaroid .sp-card.sp-leaving {
+      transform: translate(calc(-50% + 140px), 10px)
+                 rotate(8deg) scale(.97) !important;
+      opacity: .45;
+      pointer-events: none;
+    }
+
+    #singers-polaroid .sp-hint {
+      margin: -14px 0 0;
+      position: relative;
+      z-index: 20;
+      color: #a18a88;
+      font-family: 'Courier Prime', Courier, monospace;
+      font-size: 9px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 260px) {
+      #singers-polaroid .sp-card {
+        width: 190px;
+        padding: 8px 8px 3px;
+      }
+
+      #singers-polaroid .sp-name {
+        min-height: 22px;
+        font-size: 10px;
+      }
+
+      #singers-polaroid .sp-stage {
+        height: 225px;
+      }
+
+      #singers-polaroid .sp-hint {
+        margin-top: -12px;
+      }
+
+      #singers-polaroid .sp-card.sp-leaving {
+        transform: translate(calc(-50% + 85px), 8px)
+                   rotate(8deg) scale(.97) !important;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #singers-polaroid .sp-card {
+        transition: none;
+      }
+    }
+  </style>
+
+  <h2 class="sp-title">Singers of My Life</h2>
+
+  <div class="sp-stage">
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/jcP4fVDg.jpg" alt="Olivia Rodrigo">
+      <div class="sp-name">Olivia Rodrigo</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/Zy2AgC3R.jpg" alt="The Smiths">
+      <div class="sp-name">The Smiths</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/wJBRc56C.jpg" alt="Seventeen">
+      <div class="sp-name">Seventeen</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/2Aky8U4E.jpg" alt="Adele">
+      <div class="sp-name">Adele</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/AF4nQYiQ.jpg" alt="Luis Fonsi">
+      <div class="sp-name">Luis Fonsi</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/AbfdGFJr.jpg" alt="My Chemical Romance">
+      <div class="sp-name">My Chemical Romance</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/HuM6pEmF.jpg" alt="Marco Antonio Solis">
+      <div class="sp-name">Marco Antonio Solis</div>
+    </div>
+
+    <div class="sp-card">
+      <img class="sp-photo" src="https://basepic.com/UXxDxr6J.jpg" alt="Tupac">
+      <div class="sp-name">Tupac</div>
+    </div>
+  </div>
+
+  <p class="sp-hint">CLICK THE POLAROID</p>
+
+  <script>
+    (function () {
+      const root = document.getElementById('singers-polaroid');
+      if (!root || root.dataset.ready === 'true') return;
+      root.dataset.ready = 'true';
+
+      const stage = root.querySelector('.sp-stage');
+      let cards = Array.from(stage.querySelectorAll('.sp-card'));
+      let busy = false;
+
+      function arrangeCards() {
+        cards.forEach(function(card, index) {
+          const depth = index;
+          let x = 0;
+
+          if (depth > 0) {
+            const side = depth % 2 === 1 ? 1 : -1;
+            const distance = Math.ceil(depth / 2);
+            x = side * distance * 5;
+          }
+
+          const y = depth * 2.5;
+          const rotation = depth === 0
+            ? 0
+            : (depth % 2 === 1 ? 1 : -1) *
+              Math.ceil(depth / 2) * 1.2;
+
+          card.style.zIndex = cards.length - depth;
+          card.style.transform =
+            'translate(calc(-50% + ' + x + 'px), ' +
+            y + 'px) rotate(' + rotation + 'deg)';
+
+          card.style.opacity = '1';
+          card.style.pointerEvents = index === 0 ? 'auto' : 'none';
+        });
+      }
+
+      stage.addEventListener('click', function() {
+        if (busy || cards.length < 2) return;
+
+        busy = true;
+        const firstCard = cards[0];
+
+        firstCard.classList.add('sp-leaving');
+
+        setTimeout(function() {
+          firstCard.classList.remove('sp-leaving');
+          cards.push(cards.shift());
+          arrangeCards();
+          busy = false;
+        }, 400);
+      });
+
+      arrangeCards();
+    })();
+  </script>
+</div>
+</div><script>(function(){
+ var full=false,t;
+ function send(m){if(parent!==window)parent.postMessage(m,'*')}
+ function check(){
+  var now=[].some.call(document.querySelectorAll('body *'),function(e){
+   var s=getComputedStyle(e);
+   if(s.position!=='fixed'||s.display==='none'||s.visibility==='hidden'||+s.opacity===0||s.pointerEvents==='none')return false;
+   var r=e.getBoundingClientRect();return r.width>=innerWidth*.9&&r.height>=innerHeight*.9});
+  if(now!==full){full=now;send({doo:'full',on:now})}
+  if(!full)send({doo:'height',h:Math.ceil(document.getElementById('w').getBoundingClientRect().height)+8});
+ }
+ function later(){clearTimeout(t);t=setTimeout(check,80)}
+ new MutationObserver(later).observe(document.body,{subtree:true,childList:true,attributes:true});
+ new ResizeObserver(later).observe(document.getElementById('w'));
+ addEventListener('click',function(){setTimeout(check,350)},true);
+ addEventListener('load',later);
+})();</script></body></html>
